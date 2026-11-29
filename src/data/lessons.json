@@ -35,5 +35,149 @@
       { "value": "day", "label": { "ru": "День, 12–16", "en": "Afternoon, 12–16" } },
       { "value": "evening", "label": { "ru": "Вечер, 16–20", "en": "Evening, 16–20" } }
     ]
+  },
+  "page": {
+    "_comment": "Отдельная страница /lessons/. {city} и {trial} подставляются из site.json и цены пробного урока. Вопросы с answer: null на сайте не показываются — это список, что уточнить у Елены.",
+    "title": {
+      "ru": "Уроки скрипки в {city} и онлайн — Елена Шпагина",
+      "en": "Violin lessons in {city} and online — Elena Shpagina"
+    },
+    "description": {
+      "ru": "Индивидуальные уроки скрипки для детей с 4 лет и взрослых — очно в {city} и онлайн в Zoom. Пробный урок 30 минут — {trial}.",
+      "en": "One-to-one violin lessons for children from age 4 and adults — in person in {city} or online via Zoom. 30-minute trial lesson — {trial}."
+    },
+    "h1": {
+      "ru": "Уроки скрипки для детей и взрослых",
+      "en": "Violin lessons for children and adults"
+    },
+    "more": {
+      "ru": "Подробнее об уроках",
+      "en": "More about lessons"
+    },
+    "trial": {
+      "title": {
+        "ru": "Как проходит пробный урок",
+        "en": "How the trial lesson works"
+      },
+      "steps": [
+        {
+          "ru": "Вы выбираете удобный день и время в форме записи и отправляете мне сообщение в WhatsApp или Telegram. Я отвечаю и подтверждаю время.",
+          "en": "You pick a day and time in the booking form and send me the message via WhatsApp or Telegram. I reply to confirm the time."
+        },
+        {
+          "ru": "30 минут знакомимся: я смотрю на музыкальные данные — слух и чувство ритма.",
+          "en": "We spend 30 minutes getting to know each other: I assess musical aptitude — ear and sense of rhythm."
+        },
+        {
+          "ru": "Начинающие знакомятся с нотной грамотой и делают первые шаги на инструменте. С теми, кто уже играет, разбираем, над чем стоит поработать.",
+          "en": "Beginners get a first look at reading music and take their first steps on the instrument. With those who already play, we look at what to work on."
+        },
+        {
+          "ru": "Обсуждаем цели и то, как строить занятия дальше.",
+          "en": "We talk about goals and how to plan the lessons ahead."
+        }
+      ]
+    },
+    "online": {
+      "title": {
+        "ru": "Онлайн-уроки в Zoom",
+        "en": "Online lessons via Zoom"
+      },
+      "text": {
+        "ru": "Заниматься можно из любого города. Нужны компьютер, планшет или телефон с камерой и стабильный интернет. Камеру лучше поставить так, чтобы были видны скрипка, обе руки и смычок.",
+        "en": "You can study from any city. All you need is a computer, tablet or phone with a camera and a stable connection. Place the camera so that the violin, both hands and the bow are in view."
+      }
+    },
+    "faq": {
+      "title": {
+        "ru": "Частые вопросы",
+        "en": "Questions and answers"
+      },
+      "items": [
+        {
+          "q": {
+            "ru": "С какого возраста можно начать?",
+            "en": "What age can you start at?"
+          },
+          "a": {
+            "ru": "Детей беру с 4 лет. Взрослым начинать никогда не поздно — можно и совсем с нуля.",
+            "en": "Children from age 4. For adults it is never too late — you can start from scratch."
+          }
+        },
+        {
+          "q": {
+            "ru": "Сколько стоят занятия?",
+            "en": "How much do lessons cost?"
+          },
+          "a": {
+            "ru": "Пробный урок — {trial}. Остальные цены — в разделе «Стоимость» выше.",
+            "en": "The trial lesson is {trial}. Other prices are listed under “Prices” above."
+          }
+        },
+        {
+          "q": {
+            "ru": "Нужна ли своя скрипка?",
+            "en": "Do I need my own violin?"
+          },
+          "a": {
+            "ru": "Для регулярных занятий — да. Помогу подобрать инструмент: детям — по росту, от 1/16 до 4/4.",
+            "en": "For regular lessons, yes. I can help you choose one: for children, by height, from 1/16 to 4/4."
+          },
+          "_todo": "Уточнить у Елены: можно ли прийти на пробный урок без инструмента"
+        },
+        {
+          "q": {
+            "ru": "Можно ли заниматься онлайн?",
+            "en": "Can I take lessons online?"
+          },
+          "a": {
+            "ru": "Да, в Zoom, из любого города.",
+            "en": "Yes, via Zoom, from any city."
+          }
+        },
+        {
+          "q": {
+            "ru": "Готовите к поступлению и конкурсам?",
+            "en": "Do you prepare students for auditions and competitions?"
+          },
+          "a": {
+            "ru": "Да. С продолжающими работаем над программой для конкурсов и поступления в музыкальные колледжи и вузы.",
+            "en": "Yes. With returning players we work on programmes for competitions and auditions at music colleges and universities."
+          }
+        },
+        {
+          "q": {
+            "ru": "Где проходят очные уроки?",
+            "en": "Where do in-person lessons take place?"
+          },
+          "a": null,
+          "_todo": "Район или метро, у Елены или с выездом"
+        },
+        {
+          "q": {
+            "ru": "Как часто нужно заниматься?",
+            "en": "How often should lessons be?"
+          },
+          "a": null,
+          "_todo": "Рекомендуемая частота уроков в неделю"
+        },
+        {
+          "q": {
+            "ru": "Можно ли перенести урок?",
+            "en": "Can I reschedule a lesson?"
+          },
+          "a": null,
+          "_todo": "Правила переноса и отмены, срок абонемента"
+        },
+        {
+          "q": {
+            "ru": "Нужна ли своя барочная скрипка?",
+            "en": "Do I need my own Baroque violin?"
+          },
+          "a": null,
+          "_todo": "Есть ли инструмент и смычок для занятий"
+        }
+      ]
+    }
   }
 }

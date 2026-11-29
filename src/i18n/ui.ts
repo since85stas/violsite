@@ -77,6 +77,7 @@ export const ui = {
     'lessons.formats': 'Где проходят занятия',
     'lessons.offline': 'Очно',
     'lessons.online': 'Онлайн — из любого города',
+    'lessons.crumbs': 'Навигация по сайту',
 
     'book.title': 'Запись на пробный урок',
     'book.format': 'Формат',
@@ -180,6 +181,7 @@ export const ui = {
     'lessons.formats': 'Where lessons take place',
     'lessons.offline': 'In person',
     'lessons.online': 'Online — from anywhere',
+    'lessons.crumbs': 'Breadcrumb',
 
     'book.title': 'Book a trial lesson',
     'book.format': 'Format',

@@ -39,7 +39,7 @@ const service = {
   name: lang === 'ru' ? `Уроки скрипки — ${pick(site.name, lang)}` : `Violin lessons with ${pick(site.name, lang)}`,
   provider: { '@id': personId },
   areaServed: [{ '@type': 'City', name: pick(site.seo.city, lang) }, lang === 'ru' ? 'Онлайн' : 'Online'],
-  availableChannel: { '@type': 'ServiceChannel', serviceUrl: `${home}#lessons` },
+  availableChannel: { '@type': 'ServiceChannel', serviceUrl: new URL(localizePath('/lessons', lang), Astro.site).href },
   audience: { '@type': 'Audience', audienceType: lang === 'ru' ? 'Дети от 4 лет и взрослые' : 'Children from age 4 and adults' },
   ...(offers.length > 0 && { offers }),
 };
