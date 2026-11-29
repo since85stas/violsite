@@ -18,7 +18,6 @@ export const ui = {
     'nav.book': 'Записаться',
     'nav.menu': 'Меню',
 
-    'hero.eyebrow': 'Скрипачка · солистка · педагог',
     'hero.ctaLessons': 'Записаться на пробный урок',
     'hero.ctaConcerts': 'Афиша концертов',
     'hero.next': 'Ближайший концерт',
@@ -121,7 +120,6 @@ export const ui = {
     'nav.book': 'Book a lesson',
     'nav.menu': 'Menu',
 
-    'hero.eyebrow': 'Violinist · soloist · teacher',
     'hero.ctaLessons': 'Book a trial lesson',
     'hero.ctaConcerts': 'Upcoming concerts',
     'hero.next': 'Next concert',
