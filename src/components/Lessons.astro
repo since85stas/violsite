@@ -65,6 +65,10 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
 
       <BookingForm lang={lang} />
     </div>
+
+    {!standalone && (
+      <a class="lessons-more lessons-more--bottom" href={localizePath('/lessons', lang)}>{pick(lessons.page.moreBottom, lang)} →</a>
+    )}
   </div>
 </section>
 
@@ -78,6 +82,7 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
   .crumbs a:hover { color: var(--warm-ink); text-decoration: underline; text-underline-offset: 3px; }
   .lessons-more { align-self: flex-start; color: var(--warm-ink); font-weight: 500; text-underline-offset: 4px; }
   .lessons-more:hover { text-decoration-thickness: 2px; }
+  .lessons-more--bottom { display: inline-block; margin-top: 36px; }
 
   .audiences { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-bottom: 48px; }
   .audience {

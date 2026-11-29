@@ -54,6 +54,10 @@
       "ru": "Подробнее об уроках",
       "en": "More about lessons"
     },
+    "moreBottom": {
+      "ru": "Как проходит пробный урок и частые вопросы",
+      "en": "How the trial lesson works and FAQ"
+    },
     "trial": {
       "title": {
         "ru": "Как проходит пробный урок",
