@@ -58,8 +58,11 @@ const nextDate = next
 
   <div class="wrap hero__inner">
     <div class="hero__text">
-      <div class="eyebrow">{t('hero.eyebrow')}</div>
-      <h1 class="hero__name">{name}</h1>
+      <!-- Подпись входит в h1: поисковик читает заголовок целиком («Скрипачка · концерты · уроки скрипки Елена Шпагина»), а выглядит как раньше -->
+      <h1 class="hero__title">
+        <span class="eyebrow">{t('hero.eyebrow')}</span>{' '}
+        <span class="hero__name">{name}</span>
+      </h1>
       <p class="hero__tagline">{pick(site.tagline, lang)}</p>
       <p class="hero__lead">{pick(site.lead, lang)}</p>
       <div class="hero__actions">
@@ -142,8 +145,11 @@ const nextDate = next
     width: min(520px, calc(100vw - var(--photo-w) - var(--gutter) - 64px));
   }
   .hero .eyebrow { color: var(--muted); }
+  /* Подпись внутри h1 — с тем же шрифтом и интерлиньяжем, что у обычной подписи */
+  .hero__title .eyebrow { display: block; font-family: var(--body); line-height: 1.6; }
   /* Имя — главный заголовок: крупнее и в акцентном цвете (на светлом фоне — темнее, для контраста); фраза — подзаголовок */
   .hero__name {
+    display: block;
     margin-top: 16px;
     font-size: clamp(48px, 6.4vw, 88px);
     line-height: 1.02;
