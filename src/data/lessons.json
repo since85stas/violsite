@@ -10,19 +10,9 @@
       "violinSizes": ["1/16", "1/8", "1/4", "1/2", "3/4", "4/4"]
     },
     { "id": "adults", "title": { "ru": "Взрослые с нуля", "en": "Adult beginners" }, "text": { "ru": "Никогда не держали скрипку — не страшно. Разберёмся с нотами, с тем, как держать инструмент и смычок, и уже на первых занятиях вы сыграете простые мелодии.", "en": "Never held a violin? No problem. We will cover reading music and how to hold the instrument and bow, and you will play simple tunes in your very first lessons." } },
-    { "id": "advanced", "title": { "ru": "Продолжающие", "en": "Returning players" }, "text": { "ru": "Для тех, кто занимался раньше и хочет вернуться или двигаться дальше. Звук, интонация, штрихи и пьесы, которые хочется сыграть.", "en": "For those who have played before and want to come back or go further. Tone, intonation, bowing and the pieces you want to play." } },
+    { "id": "advanced", "title": { "ru": "Продолжающие", "en": "Returning players" }, "text": { "ru": "Для тех, кто уже играет на скрипке и хочет выйти на новый уровень — от уверенной игры в музыкальной школе до победы на конкурсах и поступления в профильные колледжи и ВУЗы. Работаем над качеством звука, интонацией, свободой рук и собственной интерпретацией программы.", "en": "For those who already play the violin and want to reach a new level — from confident playing at music school to winning competitions and getting into music colleges and universities. We work on tone quality, intonation, freedom in the hands and your own interpretation of the programme." } },
     { "id": "baroque", "title": { "ru": "Барочная скрипка", "en": "Baroque violin" }, "text": { "ru": "Для тех, кто уже уверенно играет на современной скрипке. Жильные струны, барочный смычок, исторические штрихи и манера исполнения музыки XVII–XVIII веков.", "en": "For players already confident on the modern violin. Gut strings, the Baroque bow, historical bowing and the performance style of 17th–18th-century music." } }
   ],
-  "prep": {
-    "title": { "ru": "Поступление в вуз и конкурсы", "en": "University auditions and competitions" },
-    "text": { "ru": "Готовлю к вступительным экзаменам в музыкальные вузы и к исполнительским конкурсам. Подбираем программу под требования приёмной комиссии или положение конкурса и доводим её до сценической готовности.", "en": "I prepare students for entrance auditions at music universities and conservatoires, and for performance competitions. We choose a programme that meets the audition requirements or competition rules and bring it to concert standard." },
-    "points": [
-      { "ru": "Программа под требования вуза или положение конкурса", "en": "A programme built around the audition requirements or competition rules" },
-      { "ru": "Гаммы, этюды, виртуозные пьесы и крупная форма", "en": "Scales, études, virtuoso pieces and large-scale works" },
-      { "ru": "Стиль, фразировка и собственная интерпретация", "en": "Style, phrasing and a personal interpretation" },
-      { "ru": "Прогоны программы целиком и работа со сценическим волнением", "en": "Full run-throughs and dealing with stage nerves" }
-    ]
-  },
   "prices": [
     { "id": "trial", "label": { "ru": "Пробный урок, 30 минут", "en": "Trial lesson, 30 min" }, "price": 1000, "currency": "RUB" },
     { "id": "45", "label": { "ru": "Урок 45 минут", "en": "Lesson, 45 min" }, "price": 2500, "currency": "RUB" },
