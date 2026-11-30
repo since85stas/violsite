@@ -1,0 +1,44 @@
+{
+  "_comment": "Страница /baroque/ — уроки барочной скрипки. {city} и {trial} подставляются как на странице уроков (src/lib/lessons.ts). Опыт — по разделу «О себе» (about.json): при правке там проверить и здесь. Вопросы с a: null на сайте не показываются — это список, что уточнить у Елены.",
+  "title": { "ru": "Уроки барочной скрипки в {city} и онлайн — Елена Шпагина", "en": "Baroque violin lessons in {city} and online — Elena Shpagina" },
+  "description": {
+    "ru": "Уроки барочной скрипки для тех, кто уже играет на современной: жильные струны, барочный смычок, исторические штрихи. Очно в {city} и онлайн. Ведёт солистка ансамблей старинной музыки Елена Шпагина.",
+    "en": "Baroque violin lessons for players of the modern violin: gut strings, the Baroque bow, historical bowing. In person in {city} or online, with Elena Shpagina, soloist with early music ensembles."
+  },
+  "crumb": { "ru": "Барочная скрипка", "en": "Baroque violin" },
+  "h1": { "ru": "Уроки барочной скрипки", "en": "Baroque violin lessons" },
+  "intro": {
+    "ru": "Для тех, кто уже уверенно играет на современной скрипке и хочет услышать музыку XVII–XVIII веков так, как она звучала во времена композиторов. Занятия индивидуальные — очно или онлайн.",
+    "en": "For players already confident on the modern violin who want to hear 17th- and 18th-century music the way it sounded in the composers’ own time. One-to-one lessons, in person or online."
+  },
+  "more": { "ru": "Подробнее о барочной скрипке", "en": "More about Baroque violin" },
+  "topics": {
+    "title": { "ru": "Чем занимаемся", "en": "What we work on" },
+    "items": [
+      { "ru": "Жильные струны: как они звучат и чем отличаются от современных.", "en": "Gut strings: how they sound and how they differ from modern strings." },
+      { "ru": "Барочный смычок: как его держать и вести.", "en": "The Baroque bow: how to hold it and draw it." },
+      { "ru": "Исторические штрихи.", "en": "Historical bowing." },
+      { "ru": "Манера исполнения музыки XVII–XVIII веков.", "en": "The performance style of 17th- and 18th-century music." }
+    ]
+  },
+  "experience": {
+    "title": { "ru": "Опыт", "en": "Experience" },
+    "items": [
+      { "ru": "Окончила Московскую консерваторию им. П. И. Чайковского — факультет исторического и современного исполнительского искусства.", "en": "Graduate of the Tchaikovsky Moscow State Conservatory, Faculty of Historical and Contemporary Performance." },
+      { "ru": "Барочную скрипку изучала на мастер-классах у Мари Леонхардт, Антона Штека, Лоренца Дуфтшмида и Синтии Робертс.", "en": "Studied Baroque violin in masterclasses with Marie Leonhardt, Anton Steck, Lorenz Duftschmid and Cynthia Roberts." },
+      { "ru": "Солистка ансамблей старинной музыки «La Campanella» и «Collegium Musicum».", "en": "Soloist with the early music ensembles La Campanella and Collegium Musicum." },
+      { "ru": "Выступает на фестивалях «Musica Iberica» в консерватории и «Московское барокко» в «Зарядье».", "en": "Performs at the Musica Iberica festival at the Conservatory and the Moscow Baroque festival at Zaryadye Hall." }
+    ]
+  },
+  "faq": {
+    "title": { "ru": "Частые вопросы", "en": "Questions and answers" },
+    "items": [
+      { "q": { "ru": "Можно ли начать барочную скрипку с нуля?", "en": "Can I start Baroque violin from scratch?" }, "a": { "ru": "Эти уроки — для тех, кто уже уверенно играет на современной скрипке. Если вы только начинаете, приходите на обычные уроки скрипки.", "en": "These lessons are for players already confident on the modern violin. If you are just starting out, take regular violin lessons first." } },
+      { "q": { "ru": "Сколько стоят занятия?", "en": "How much do lessons cost?" }, "a": { "ru": "Так же, как обычные уроки. Пробный урок — {trial}.", "en": "The same as regular lessons. The trial lesson is {trial}." } },
+      { "q": { "ru": "Можно ли заниматься онлайн?", "en": "Can I take lessons online?" }, "a": { "ru": "Да, в Zoom, из любого города.", "en": "Yes, via Zoom, from any city." } },
+      { "q": { "ru": "Нужна ли своя барочная скрипка и смычок?", "en": "Do I need my own Baroque violin and bow?" }, "a": null, "_todo": "Есть ли инструмент и смычок для занятий, можно ли начать на современной скрипке с жильными струнами" },
+      { "q": { "ru": "В каком строе играем?", "en": "What pitch do we play at?" }, "a": null, "_todo": "Строй (415 / 440 Гц) — есть ли смысл писать" },
+      { "q": { "ru": "Какой репертуар проходим?", "en": "What repertoire do we study?" }, "a": null, "_todo": "Композиторы и произведения, с которых обычно начинаете" }
+    ]
+  }
+}

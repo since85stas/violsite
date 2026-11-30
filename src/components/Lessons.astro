@@ -4,6 +4,7 @@
 import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 import lessons from '../data/lessons.json';
+import baroque from '../data/baroque.json';
 import { formatPrice } from '../lib/lessons';
 import BookingForm from './BookingForm.astro';
 
@@ -42,6 +43,9 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
               </ul>
               <p class="audience__note">{t('lessons.sizes')}</p>
             </>
+          )}
+          {a.id === 'baroque' && (
+            <a class="audience__more" href={localizePath('/baroque', lang)}>{pick(baroque.more, lang)} →</a>
           )}
         </div>
       ))}
@@ -91,6 +95,7 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
   }
   .audience p { font-size: 15px; }
   .audience__note { font-size: 13px !important; }
+  .audience__more { margin-top: auto; padding-top: 4px; font-size: 15px; font-weight: 500; color: var(--warm-ink); text-underline-offset: 3px; }
   .sizes { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .sizes li {
     font-size: 12px; font-variant-numeric: tabular-nums; padding: 2px 8px; border-radius: 999px;

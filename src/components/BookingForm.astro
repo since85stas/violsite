@@ -7,8 +7,9 @@ import { type Lang, useTranslations, pick } from '../i18n/ui';
 import lessons from '../data/lessons.json';
 import site from '../data/site.json';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+// who — value из lessons.form.whoOptions, выбранный заранее (например, 'baroque' на странице барочной скрипки)
+interface Props { lang: Lang; who?: string }
+const { lang, who } = Astro.props;
 const t = useTranslations(lang);
 const { whoOptions, timeOptions, daysAhead, skipWeekdays } = lessons.form;
 const c = site.contacts;
@@ -76,7 +77,7 @@ const texts = {
   <label class="field">
     <span class="field__label">{t('book.who')}</span>
     <select name="who" id="book-who">
-      {whoOptions.map((o) => <option value={pick(o.label, lang)}>{pick(o.label, lang)}</option>)}
+      {whoOptions.map((o) => <option value={pick(o.label, lang)} selected={o.value === who}>{pick(o.label, lang)}</option>)}
     </select>
   </label>
 
