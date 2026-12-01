@@ -43,8 +43,8 @@
       "en": "Violin lessons in {city} and online — Elena Shpagina"
     },
     "description": {
-      "ru": "Индивидуальные уроки скрипки для детей с 4 лет и взрослых — очно в {city} и онлайн в Zoom. Пробный урок 30 минут — {trial}.",
-      "en": "One-to-one violin lessons for children from age 4 and adults — in person in {city} or online via Zoom. 30-minute trial lesson — {trial}."
+      "ru": "Индивидуальные уроки скрипки для детей с 4 лет и взрослых — очно в {city} и онлайн. Пробный урок 30 минут — {trial}.",
+      "en": "One-to-one violin lessons for children from age 4 and adults — in person in {city} or online. 30-minute trial lesson — {trial}."
     },
     "h1": {
       "ru": "Уроки скрипки для детей и взрослых",
@@ -84,8 +84,8 @@
     },
     "online": {
       "title": {
-        "ru": "Онлайн-уроки в Zoom",
-        "en": "Online lessons via Zoom"
+        "ru": "Онлайн-уроки",
+        "en": "Online lessons"
       },
       "text": {
         "ru": "Заниматься можно из любого города. Нужны компьютер, планшет или телефон с камерой и стабильный интернет. Камеру лучше поставить так, чтобы были видны скрипка, обе руки и смычок.",
