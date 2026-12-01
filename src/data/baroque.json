@@ -16,7 +16,7 @@
     "title": { "ru": "Чем занимаемся", "en": "What we work on" },
     "items": [
       { "ru": "Жильные струны: как они звучат и чем отличаются от современных.", "en": "Gut strings: how they sound and how they differ from modern strings." },
-      { "ru": "Барочный смычок: как его держать и вести.", "en": "The Baroque bow: how to hold it and draw it." },
+      { "ru": "Барочный смычок: особенности звукоизвлечения.", "en": "The Baroque bow: its particular way of producing sound." },
       { "ru": "Исторические штрихи.", "en": "Historical bowing." },
       { "ru": "Манера исполнения музыки XVII–XVIII веков.", "en": "The performance style of 17th- and 18th-century music." }
     ]
@@ -25,7 +25,7 @@
     "title": { "ru": "Опыт", "en": "Experience" },
     "items": [
       { "ru": "Окончила Московскую консерваторию им. П. И. Чайковского — факультет исторического и современного исполнительского искусства.", "en": "Graduate of the Tchaikovsky Moscow State Conservatory, Faculty of Historical and Contemporary Performance." },
-      { "ru": "Барочную скрипку изучала на мастер-классах у Мари Леонхардт, Антона Штека, Лоренца Дуфтшмида и Синтии Робертс.", "en": "Studied Baroque violin in masterclasses with Marie Leonhardt, Anton Steck, Lorenz Duftschmid and Cynthia Roberts." },
+      { "ru": "Барочную скрипку изучала на мастер-классах у Марии Леонхардт, Антона Штека, Лоренца Дуфтшмида и Синтии Робертс.", "en": "Studied Baroque violin in masterclasses with Marie Leonhardt, Anton Steck, Lorenz Duftschmid and Cynthia Roberts." },
       { "ru": "Солистка ансамблей старинной музыки «La Campanella» и «Collegium Musicum».", "en": "Soloist with the early music ensembles La Campanella and Collegium Musicum." },
       { "ru": "Выступает на фестивалях «Musica Iberica» в консерватории и «Московское барокко» в «Зарядье».", "en": "Performs at the Musica Iberica festival at the Conservatory and the Moscow Baroque festival at Zaryadye Hall." }
     ]
