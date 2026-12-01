@@ -67,4 +67,5 @@ jobs:
 
       - name: Summary
         if: steps.token.outputs.ok == 'true'
-        run: echo "Тестовый сайт (ветка ${{ github.ref_name }}): https://${{ github.repository_owner }}.github.io/${{ env.STAGING_REPO }}/" >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          echo "Тестовый сайт (ветка ${{ github.ref_name }}): https://${{ github.repository_owner }}.github.io/${{ env.STAGING_REPO }}/" >> "$GITHUB_STEP_SUMMARY"
