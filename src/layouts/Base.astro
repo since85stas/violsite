@@ -24,6 +24,8 @@ const pageDescription = description ?? pick(site.seo.description, lang);
 const canonical = new URL(localizePath(path, lang), Astro.site);
 const altRu = new URL(localizePath(path, 'ru'), Astro.site);
 const altEn = new URL(localizePath(path, 'en'), Astro.site);
+// Тестовая сборка (STAGING=1, см. .github/workflows/staging.yml): закрыта от поисковиков и помечена плашкой
+const staging = import.meta.env.STAGING === '1';
 ---
 <!doctype html>
 <html lang={lang}>
@@ -56,7 +58,9 @@ const altEn = new URL(localizePath(path, 'en'), Astro.site);
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#151311" media="(prefers-color-scheme: dark)" />
-    <meta name="format-detection" content="telephone=no" />    <meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} />
+    <meta name="format-detection" content="telephone=no" />
+    {staging && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} />
     <meta property="og:locale:alternate" content={lang === 'ru' ? 'en_US' : 'ru_RU'} />
 
     <slot name="head" />
@@ -103,6 +107,7 @@ const altEn = new URL(localizePath(path, 'en'), Astro.site);
     </script>
   </head>
   <body>
+    {staging && <div class="staging-bar">{lang === 'ru' ? 'Тестовая версия сайта — не для публикации' : 'Test version of the site — not public'}</div>}
     <Header lang={lang} path={path} />
     <main id="top">
       <slot />
