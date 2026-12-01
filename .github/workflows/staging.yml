@@ -1,0 +1,70 @@
+name: Build and deploy test site
+
+# Тестовая версия сайта: https://<логин>.github.io/violsite-staging/
+# Пуш в любую ветку, кроме main, собирает её и выкладывает в отдельный репозиторий violsite-staging
+# (на тестовом сайте всегда последняя запушенная ветка). Живой сайт собирается только из main (deploy.yml).
+# Можно выложить любую ветку вручную: Actions → Build and deploy test site → Run workflow → выбрать ветку.
+# Тестовая сборка закрыта от поисковиков (noindex, robots.txt Disallow) и помечена красной плашкой.
+# Нужно: репозиторий violsite-staging (публичный, Pages из ветки gh-pages) и секрет STAGING_TOKEN —
+# fine-grained token с правом Contents: Read and write только на violsite-staging. См. README → «Тестовый сайт».
+
+on:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Новая выкладка отменяет недоделанную старую
+concurrency:
+  group: staging
+  cancel-in-progress: true
+
+env:
+  STAGING_REPO: violsite-staging
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      # Пока секрета нет — тихо пропускаем выкладку, а не падаем на каждом пуше
+      - name: Check token
+        id: token
+        env:
+          TOKEN: ${{ secrets.STAGING_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "::notice::Секрет STAGING_TOKEN не задан — тестовый сайт не обновляется"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.token.outputs.ok == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.token.outputs.ok == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+        if: steps.token.outputs.ok == 'true'
+      - run: npm run build
+        if: steps.token.outputs.ok == 'true'
+        env:
+          STAGING: '1'
+          CONCERTS_CSV_URL: ${{ vars.CONCERTS_CSV_URL }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io
+          BASE_PATH: /${{ env.STAGING_REPO }}/
+
+      - name: Publish to ${{ env.STAGING_REPO }}
+        if: steps.token.outputs.ok == 'true'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.STAGING_TOKEN }}
+          external_repository: ${{ github.repository_owner }}/${{ env.STAGING_REPO }}
+          publish_branch: gh-pages
+          publish_dir: ./dist
+          force_orphan: true
+          full_commit_message: Тестовая сборка ветки ${{ github.ref_name }} (${{ github.sha }})
+
+      - name: Summary
+        if: steps.token.outputs.ok == 'true'
+        run: echo "Тестовый сайт (ветка ${{ github.ref_name }}): https://${{ github.repository_owner }}.github.io/${{ env.STAGING_REPO }}/" >> "$GITHUB_STEP_SUMMARY"

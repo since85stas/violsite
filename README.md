@@ -91,6 +91,26 @@ docs/              план, чек-листы, прототип, тестова
 4. Подтвердить домен в настройках аккаунта: **Settings → Pages → Verified domains**.
 5. Пересобрать сайт (Run workflow) — ссылки станут от корня домена.
 
+### Тестовый сайт
+
+Чтобы посмотреть изменения до публикации, работа ведётся в отдельной ветке. Пуш в любую ветку, кроме `main`,
+собирает её и выкладывает на `https://<логин>.github.io/violsite-staging/` (workflow `staging.yml`).
+На тестовом сайте всегда последняя запушенная ветка; любую другую можно выложить вручную:
+**Actions → Build and deploy test site → Run workflow** → выбрать ветку. Живой сайт собирается только из `main`.
+Тестовая сборка закрыта от поисковиков (`noindex`, `robots.txt: Disallow: /`) и помечена красной плашкой.
+
+Настройка (один раз):
+1. Создать **публичный** репозиторий `violsite-staging` с README (чтобы в нём была хотя бы одна ветка).
+2. Токен: **Settings аккаунта → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+   Repository access — **Only select repositories** → `violsite-staging`; Permissions → **Contents: Read and write**.
+3. В репозитории `violsite`: **Settings → Secrets and variables → Actions → New repository secret**,
+   имя `STAGING_TOKEN`, значение — токен.
+4. Запушить любую ветку (или Run workflow). После первой выкладки в `violsite-staging`:
+   **Settings → Pages → Source: Deploy from a branch → `gh-pages` / root**.
+
+Пока секрета нет, workflow ничего не выкладывает и не падает. У токена есть срок действия — когда истечёт,
+выпустить новый и обновить секрет.
+
 ### Если GitHub Pages плохо открывается в России
 
 Сайт полностью статический: папку `dist/` можно выложить на любой хостинг (Beget, Timeweb и т.п.)
