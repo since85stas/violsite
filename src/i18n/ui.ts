@@ -75,7 +75,7 @@ export const ui = {
     'lessons.priceOnRequest': 'уточняется',
     'lessons.sizes': 'Подберём размер скрипки по росту ребёнка',
     'lessons.formats': 'Где проходят занятия',
-    'lessons.offline': 'Очно',
+    'lessons.offline': 'Очно — в {cityAnd}',
     'lessons.online': 'Онлайн — из любого города',
     'lessons.crumbs': 'Навигация по сайту',
 
@@ -179,7 +179,7 @@ export const ui = {
     'lessons.priceOnRequest': 'on request',
     'lessons.sizes': 'We will pick the right violin size for your child',
     'lessons.formats': 'Where lessons take place',
-    'lessons.offline': 'In person',
+    'lessons.offline': 'In person — in {cityAnd}',
     'lessons.online': 'Online — from anywhere',
     'lessons.crumbs': 'Breadcrumb',
 

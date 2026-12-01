@@ -5,7 +5,7 @@ import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 import lessons from '../data/lessons.json';
 import baroque from '../data/baroque.json';
-import { formatPrice } from '../lib/lessons';
+import { fillLessons, formatPrice } from '../lib/lessons';
 import BookingForm from './BookingForm.astro';
 
 interface Props { lang: Lang; standalone?: boolean }
@@ -62,7 +62,7 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
 
         <h3 class="lessons-info__formats">{t('lessons.formats')}</h3>
         <ul class="formats">
-          <li><strong>{t('lessons.offline')}</strong></li>
+          <li><strong>{fillLessons(t('lessons.offline'), lang)}</strong></li>
           <li><strong>{t('lessons.online')}</strong></li>
         </ul>
       </div>
