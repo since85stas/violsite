@@ -5,6 +5,7 @@ import { type Lang, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 import lessons from '../data/lessons.json';
 import { withBase } from '../lib/url';
+import { servedCities } from '../lib/lessons';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -38,7 +39,7 @@ const service = {
   serviceType: lang === 'ru' ? 'Уроки скрипки' : 'Violin lessons',
   name: lang === 'ru' ? `Уроки скрипки — ${pick(site.name, lang)}` : `Violin lessons with ${pick(site.name, lang)}`,
   provider: { '@id': personId },
-  areaServed: [{ '@type': 'City', name: pick(site.seo.city, lang) }, lang === 'ru' ? 'Онлайн' : 'Online'],
+  areaServed: [...servedCities(lang), lang === 'ru' ? 'Онлайн' : 'Online'],
   availableChannel: { '@type': 'ServiceChannel', serviceUrl: new URL(localizePath('/lessons', lang), Astro.site).href },
   audience: { '@type': 'Audience', audienceType: lang === 'ru' ? 'Дети от 4 лет и взрослые' : 'Children from age 4 and adults' },
   ...(offers.length > 0 && { offers }),

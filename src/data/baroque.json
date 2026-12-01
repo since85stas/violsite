@@ -1,9 +1,9 @@
 {
-  "_comment": "Страница /baroque/ — уроки барочной скрипки. {city} и {trial} подставляются как на странице уроков (src/lib/lessons.ts). Опыт — по разделу «О себе» (about.json): при правке там проверить и здесь. Вопросы с a: null на сайте не показываются — это список, что уточнить у Елены.",
+  "_comment": "Страница /baroque/ — уроки барочной скрипки. {city}, {cityAnd} и {trial} подставляются как на странице уроков (src/lib/lessons.ts). Опыт — по разделу «О себе» (about.json): при правке там проверить и здесь. Вопросы с a: null на сайте не показываются — это список, что уточнить у Елены.",
   "title": { "ru": "Уроки барочной скрипки в {city} и онлайн — Елена Шпагина", "en": "Baroque violin lessons in {city} and online — Elena Shpagina" },
   "description": {
-    "ru": "Уроки барочной скрипки для тех, кто уже играет и хочет научиться играть в историческом стиле: жильные струны, барочный смычок, исторические штрихи. Очно в {city} и онлайн. Ведёт солистка ансамблей старинной музыки Елена Шпагина.",
-    "en": "Baroque violin lessons for those who already play and want to learn to play in historical style: gut strings, the Baroque bow, historical bowing. In person in {city} or online, with Elena Shpagina, soloist with early music ensembles."
+    "ru": "Уроки барочной скрипки для тех, кто уже играет и хочет научиться играть в историческом стиле: жильные струны, барочный смычок, исторические штрихи. Очно в {cityAnd}, а также онлайн. Ведёт солистка ансамблей старинной музыки Елена Шпагина.",
+    "en": "Baroque violin lessons for those who already play and want to learn to play in historical style: gut strings, the Baroque bow, historical bowing. In person in {cityAnd} or online, with Elena Shpagina, soloist with early music ensembles."
   },
   "crumb": { "ru": "Барочная скрипка", "en": "Baroque violin" },
   "h1": { "ru": "Уроки барочной скрипки", "en": "Baroque violin lessons" },

@@ -18,8 +18,11 @@
       "ru": "Скрипачка Елена Шпагина: афиша концертов, видео и уроки скрипки для детей и взрослых — очно и онлайн. Пробный урок.",
       "en": "Violinist Elena Shpagina: concert schedule, videos and violin lessons for children and adults — in person or online."
     },
-    "_city_comment": "Город для поисковиков (уроки «в городе»). TODO: подтвердить у Елены.",
-    "city": { "ru": "Москва", "en": "Moscow" }
+    "_cities_comment": "Города очных уроков — для заголовков и описаний страниц уроков ({city}, {cityAnd} в lessons.json и baroque.json) и разметки schema.org. Первый — основной. in — форма для «в …» (предложный падеж).",
+    "cities": [
+      { "ru": "Раменское", "en": "Ramenskoye", "in": { "ru": "Раменском", "en": "Ramenskoye" } },
+      { "ru": "Москва", "en": "Moscow", "in": { "ru": "Москве", "en": "Moscow" } }
+    ]
   },
   "privacy": {
     "_comment": "Для страницы политики конфиденциальности. TODO: заполнить и показать текст юристу.",

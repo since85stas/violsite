@@ -8,7 +8,7 @@ import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 import lessons from '../data/lessons.json';
 import page from '../data/baroque.json';
-import { fillLessons, formatPrice } from '../lib/lessons';
+import { fillLessons, formatPrice, servedCities } from '../lib/lessons';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -29,7 +29,7 @@ const jsonLd = [
     name: fill(page.title),
     description: fill(page.description),
     provider: { '@type': 'Person', '@id': personId, name: pick(site.name, lang) },
-    areaServed: [{ '@type': 'City', name: pick(site.seo.city, lang) }, lang === 'ru' ? 'Онлайн' : 'Online'],
+    areaServed: [...servedCities(lang), lang === 'ru' ? 'Онлайн' : 'Online'],
     availableChannel: { '@type': 'ServiceChannel', serviceUrl: abs('/baroque') },
     ...(offers.length > 0 && { offers }),
   },

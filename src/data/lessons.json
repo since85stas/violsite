@@ -37,14 +37,14 @@
     ]
   },
   "page": {
-    "_comment": "Отдельная страница /lessons/. {city} и {trial} подставляются из site.json и цены пробного урока. Вопросы с answer: null на сайте не показываются — это список, что уточнить у Елены.",
+    "_comment": "Отдельная страница /lessons/. {city} (города через запятую: «Раменском, Москве»), {cityAnd} («Раменском и Москве») и {trial} подставляются из site.json → seo.cities и цены пробного урока. Вопросы с answer: null на сайте не показываются — это список, что уточнить у Елены.",
     "title": {
       "ru": "Уроки скрипки в {city} и онлайн — Елена Шпагина",
       "en": "Violin lessons in {city} and online — Elena Shpagina"
     },
     "description": {
-      "ru": "Индивидуальные уроки скрипки для детей с 4 лет и взрослых — очно в {city} и онлайн. Пробный урок 30 минут — {trial}.",
-      "en": "One-to-one violin lessons for children from age 4 and adults — in person in {city} or online. 30-minute trial lesson — {trial}."
+      "ru": "Индивидуальные уроки скрипки для детей с 4 лет и взрослых — очно в {cityAnd}, а также онлайн. Пробный урок 30 минут — {trial}.",
+      "en": "One-to-one violin lessons for children from age 4 and adults — in person in {cityAnd} or online. 30-minute trial lesson — {trial}."
     },
     "h1": {
       "ru": "Уроки скрипки для детей и взрослых",
@@ -154,8 +154,11 @@
             "ru": "Где проходят очные уроки?",
             "en": "Where do in-person lessons take place?"
           },
-          "a": null,
-          "_todo": "Район или метро, у Елены или с выездом"
+          "a": {
+            "ru": "В {cityAnd}.",
+            "en": "In {cityAnd}."
+          },
+          "_todo": "Дописать подробности: у Елены или с выездом, район или метро в Москве"
         },
         {
           "q": {
