@@ -2,14 +2,14 @@
   "_comment": "Страница /baroque/ — уроки барочной скрипки. {city} и {trial} подставляются как на странице уроков (src/lib/lessons.ts). Опыт — по разделу «О себе» (about.json): при правке там проверить и здесь. Вопросы с a: null на сайте не показываются — это список, что уточнить у Елены.",
   "title": { "ru": "Уроки барочной скрипки в {city} и онлайн — Елена Шпагина", "en": "Baroque violin lessons in {city} and online — Elena Shpagina" },
   "description": {
-    "ru": "Уроки барочной скрипки для тех, кто уже играет и хочет освоить исторический стиль: жильные струны, барочный смычок, исторические штрихи. Очно в {city} и онлайн. Ведёт солистка ансамблей старинной музыки Елена Шпагина.",
-    "en": "Baroque violin lessons for those who already play and want to learn historical style: gut strings, the Baroque bow, historical bowing. In person in {city} or online, with Elena Shpagina, soloist with early music ensembles."
+    "ru": "Уроки барочной скрипки для тех, кто уже играет и хочет научиться играть в историческом стиле: жильные струны, барочный смычок, исторические штрихи. Очно в {city} и онлайн. Ведёт солистка ансамблей старинной музыки Елена Шпагина.",
+    "en": "Baroque violin lessons for those who already play and want to learn to play in historical style: gut strings, the Baroque bow, historical bowing. In person in {city} or online, with Elena Shpagina, soloist with early music ensembles."
   },
   "crumb": { "ru": "Барочная скрипка", "en": "Baroque violin" },
   "h1": { "ru": "Уроки барочной скрипки", "en": "Baroque violin lessons" },
   "intro": {
-    "ru": "Для тех, кто уже играет на скрипке и хочет исполнять музыку XVII–XVIII веков в историческом стиле — так, как она звучала во времена композиторов. Занятия индивидуальные — очно или онлайн.",
-    "en": "For those who already play the violin and want to perform 17th- and 18th-century music in historical style — the way it sounded in the composers’ own time. One-to-one lessons, in person or online."
+    "ru": "Для тех, кто уже играет на скрипке и хочет научиться играть музыку XVII–XVIII веков в историческом стиле — так, как она звучала во времена композиторов. Занятия индивидуальные — очно или онлайн.",
+    "en": "For those who already play the violin and want to learn to play 17th- and 18th-century music in historical style — the way it sounded in the composers’ own time. One-to-one lessons, in person or online."
   },
   "more": { "ru": "Подробнее о барочной скрипке", "en": "More about Baroque violin" },
   "topics": {
