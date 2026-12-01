@@ -35,7 +35,7 @@
     "items": [
       { "q": { "ru": "Можно ли начать барочную скрипку с нуля?", "en": "Can I start Baroque violin from scratch?" }, "a": { "ru": "Эти уроки — для тех, кто уже уверенно играет на современной скрипке. Если вы только начинаете, приходите на обычные уроки скрипки.", "en": "These lessons are for players already confident on the modern violin. If you are just starting out, take regular violin lessons first." } },
       { "q": { "ru": "Сколько стоят занятия?", "en": "How much do lessons cost?" }, "a": { "ru": "Так же, как обычные уроки. Пробный урок — {trial}.", "en": "The same as regular lessons. The trial lesson is {trial}." } },
-      { "q": { "ru": "Можно ли заниматься онлайн?", "en": "Can I take lessons online?" }, "a": { "ru": "Да, в Zoom, из любого города.", "en": "Yes, via Zoom, from any city." } },
+      { "q": { "ru": "Можно ли заниматься онлайн?", "en": "Can I take lessons online?" }, "a": { "ru": "Да, из любого города.", "en": "Yes, from any city." } },
       { "q": { "ru": "Нужна ли своя барочная скрипка и смычок?", "en": "Do I need my own Baroque violin and bow?" }, "a": null, "_todo": "Есть ли инструмент и смычок для занятий, можно ли начать на современной скрипке с жильными струнами" },
       { "q": { "ru": "В каком строе играем?", "en": "What pitch do we play at?" }, "a": null, "_todo": "Строй (415 / 440 Гц) — есть ли смысл писать" },
       { "q": { "ru": "Какой репертуар проходим?", "en": "What repertoire do we study?" }, "a": null, "_todo": "Композиторы и произведения, с которых обычно начинаете" }

@@ -69,8 +69,8 @@
           "en": "You pick a day and time in the booking form and send me the message via WhatsApp or Telegram. I reply to confirm the time."
         },
         {
-          "ru": "30 минут знакомимся: я смотрю на музыкальные данные — слух и чувство ритма.",
-          "en": "We spend 30 minutes getting to know each other: I assess musical aptitude — ear and sense of rhythm."
+          "ru": "Занятие пробного урока длится 30 минут. Я смотрю на музыкальные данные — слух и чувство ритма.",
+          "en": "The trial lesson lasts 30 minutes. I assess musical aptitude — ear and sense of rhythm."
         },
         {
           "ru": "Начинающие знакомятся с нотной грамотой и делают первые шаги на инструменте. С теми, кто уже играет, разбираем, над чем стоит поработать.",
@@ -135,8 +135,8 @@
             "en": "Can I take lessons online?"
           },
           "a": {
-            "ru": "Да, в Zoom, из любого города.",
-            "en": "Yes, via Zoom, from any city."
+            "ru": "Да, из любого города.",
+            "en": "Yes, from any city."
           }
         },
         {
@@ -145,8 +145,8 @@
             "en": "Do you prepare students for auditions and competitions?"
           },
           "a": {
-            "ru": "Да. С продолжающими работаем над программой для конкурсов и поступления в музыкальные колледжи и вузы.",
-            "en": "Yes. With returning players we work on programmes for competitions and auditions at music colleges and universities."
+            "ru": "Да, мои ученики регулярно участвуют в конкурсах и занимают призовые места.",
+            "en": "Yes, my students regularly take part in competitions and win prizes."
           }
         },
         {
