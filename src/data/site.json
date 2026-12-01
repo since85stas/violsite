@@ -19,6 +19,8 @@
       "en": "Violinist Elena Shpagina: concert schedule, videos and violin lessons for children and adults — in person or online."
     },
     "_cities_comment": "Города очных уроков — для заголовков и описаний страниц уроков ({city}, {cityAnd} в lessons.json и baroque.json) и разметки schema.org. Первый — основной. in — форма для «в …» (предложный падеж).",
+    "_verification_comment": "Коды подтверждения прав: Яндекс.Вебмастер (yandex-verification) и Google Search Console (google-site-verification). Пусто — мета-тег не выводится.",
+    "verification": { "yandex": "60c7c6c067195964", "google": "" },
     "cities": [
       { "ru": "Раменское", "en": "Ramenskoye", "in": { "ru": "Раменском", "en": "Ramenskoye" } },
       { "ru": "Москва", "en": "Moscow", "in": { "ru": "Москве", "en": "Moscow" } }

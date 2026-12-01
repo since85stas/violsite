@@ -60,6 +60,8 @@ const staging = import.meta.env.STAGING === '1';
     <meta name="theme-color" content="#151311" media="(prefers-color-scheme: dark)" />
     <meta name="format-detection" content="telephone=no" />
     {staging && <meta name="robots" content="noindex, nofollow" />}
+    {!staging && site.seo.verification.yandex && <meta name="yandex-verification" content={site.seo.verification.yandex} />}
+    {!staging && site.seo.verification.google && <meta name="google-site-verification" content={site.seo.verification.google} />}
     <meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} />
     <meta property="og:locale:alternate" content={lang === 'ru' ? 'en_US' : 'ru_RU'} />
 
