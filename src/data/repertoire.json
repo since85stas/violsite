@@ -3,7 +3,7 @@
   "programmes": [
     {
       "title": { "ru": "А. Вивальди. «Времена года»", "en": "A. Vivaldi. The Four Seasons" },
-      "lineup": { "ru": "Скрипка и клавесин", "en": "Violin and harpsichord" },
+      "lineup": { "ru": "Скрипка и клавесин (орган)", "en": "Violin and harpsichord (or organ)" },
       "duration": { "ru": "60–70 минут", "en": "60–70 minutes" },
       "text": {
         "ru": "Знаменитый цикл в камерном переложении для барочной скрипки и клавесина (органа).",
