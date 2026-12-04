@@ -49,81 +49,142 @@
   ],
   "repertoire": [
     {
-      "title": { "ru": "Пьесы для скрипки и фортепиано", "en": "Pieces for violin and piano" },
+      "title": { "ru": "Барокко", "en": "Baroque" },
       "items": [
         {
-          "composer": { "ru": "Фриц Крейслер", "en": "Fritz Kreisler" },
+          "composer": { "ru": "И. С. Бах", "en": "J. S. Bach" },
           "works": {
-            "ru": ["«Маленький венский марш»", "«Цыганка»", "«Прелюдия и аллегро» в стиле Пуньяни", "Три старинных венских вальса: «Муки любви», «Радость любви», «Прекрасный розмарин»"],
-            "en": ["Marche miniature viennoise", "La Gitana", "Praeludium and Allegro in the style of Pugnani", "Three Old Viennese Dances: Liebesleid, Liebesfreud, Schön Rosmarin"]
+            "ru": ["Сонаты и партиты для скрипки соло, BWV 1001–1006", "Сонаты для скрипки и клавесина, BWV 1014–1019"],
+            "en": ["Sonatas and partitas for solo violin, BWV 1001–1006", "Sonatas for violin and harpsichord, BWV 1014–1019"]
           }
         },
         {
-          "composer": { "ru": "Бела Барток", "en": "Béla Bartók" },
+          "composer": { "ru": "А. Корелли", "en": "A. Corelli" },
           "works": {
-            "ru": ["«6 румынских танцев»"],
-            "en": ["Romanian Folk Dances"]
+            "ru": ["Сонаты для скрипки, op. 5"],
+            "en": ["Violin sonatas, Op. 5"]
           }
         },
         {
-          "composer": { "ru": "Григораш Динику", "en": "Grigoraș Dinicu" },
+          "composer": { "ru": "А. Вивальди", "en": "A. Vivaldi" },
           "works": {
-            "ru": ["«Жаворонок»"],
-            "en": ["The Lark (Ciocârlia)"]
+            "ru": ["«Времена года»", "Концерты из цикла L’estro armonico, op. 3"],
+            "en": ["The Four Seasons", "Concertos from L’estro armonico, Op. 3"]
           }
         },
         {
-          "composer": { "ru": "Сергей Рахманинов", "en": "Sergei Rachmaninoff" },
+          "composer": { "ru": "Г. Ф. Телеман", "en": "G. P. Telemann" },
           "works": {
-            "ru": ["Вариация № 18 из «Рапсодии на тему Паганини»", "«Вокализ»"],
-            "en": ["Variation No. 18 from Rhapsody on a Theme of Paganini", "Vocalise"]
+            "ru": ["12 фантазий для скрипки соло"],
+            "en": ["12 Fantasias for solo violin"]
+          }
+        }
+      ]
+    },
+    {
+      "title": { "ru": "Классика и романтизм", "en": "Classical and Romantic" },
+      "items": [
+        {
+          "composer": { "ru": "В. А. Моцарт", "en": "W. A. Mozart" },
+          "works": {
+            "ru": ["Концерты для скрипки с оркестром № 3–5", "Соната для скрипки и фортепиано ми минор, K. 304"],
+            "en": ["Violin concertos Nos. 3–5", "Sonata for violin and piano in E minor, K. 304"]
           }
         },
         {
-          "composer": { "ru": "Пабло Сарасате", "en": "Pablo de Sarasate" },
+          "composer": { "ru": "Л. ван Бетховен", "en": "L. van Beethoven" },
           "works": {
-            "ru": ["«Интродукция и тарантелла», op. 43", "«Цыганские напевы», op. 20", "«Баскское каприччио», op. 24", "«Хабанера»"],
-            "en": ["Introduction and Tarantella, Op. 43", "Zigeunerweisen, Op. 20", "Caprice basque, Op. 24", "Habanera"]
+            "ru": ["Сонаты для скрипки и фортепиано № 5 и № 9"],
+            "en": ["Violin sonatas Nos. 5 and 9"]
           }
         },
         {
-          "composer": { "ru": "Пётр Чайковский", "en": "Pyotr Tchaikovsky" },
+          "composer": { "ru": "С. Франк", "en": "C. Franck" },
+          "works": {
+            "ru": ["Соната для скрипки и фортепиано ля мажор, FWV 8"],
+            "en": ["Sonata for violin and piano in A major, FWV 8"]
+          }
+        },
+        {
+          "composer": { "ru": "Г. Венявский", "en": "H. Wieniawski" },
+          "works": {
+            "ru": ["Полонез ре мажор"],
+            "en": ["Polonaise in D major"]
+          }
+        },
+        {
+          "composer": { "ru": "П. Чайковский", "en": "P. Tchaikovsky" },
           "works": {
             "ru": ["«Размышление», op. 42 № 1", "«Скерцо», op. 42 № 2", "«Мелодия», op. 42 № 3", "«Меланхолическая серенада», op. 26", "«Русский танец» из балета «Лебединое озеро», op. 20"],
             "en": ["Méditation, Op. 42 No. 1", "Scherzo, Op. 42 No. 2", "Mélodie, Op. 42 No. 3", "Sérénade mélancolique, Op. 26", "Russian Dance from Swan Lake, Op. 20"]
           }
         },
         {
-          "composer": { "ru": "Генрик Венявский", "en": "Henryk Wieniawski" },
+          "composer": { "ru": "Э. Григ", "en": "E. Grieg" },
           "works": {
-            "ru": ["Полонез ре мажор"],
-            "en": ["Polonaise in D major"]
+            "ru": ["Соната для скрипки и фортепиано № 3 до минор, op. 45"],
+            "en": ["Sonata for violin and piano No. 3 in C minor, Op. 45"]
+          }
+        },
+        {
+          "composer": { "ru": "П. Сарасате", "en": "P. de Sarasate" },
+          "works": {
+            "ru": ["«Интродукция и тарантелла», op. 43", "«Цыганские напевы», op. 20", "«Баскское каприччио», op. 24", "«Хабанера»"],
+            "en": ["Introduction and Tarantella, Op. 43", "Zigeunerweisen, Op. 20", "Caprice basque, Op. 24", "Habanera"]
           }
         }
       ]
     },
     {
-      "title": { "ru": "Сонаты для скрипки и фортепиано", "en": "Sonatas for violin and piano" },
+      "title": { "ru": "XX–XXI век", "en": "20th–21st century" },
       "items": [
         {
-          "composer": { "ru": "Сезар Франк", "en": "César Franck" },
+          "composer": { "ru": "С. Рахманинов", "en": "S. Rachmaninoff" },
           "works": {
-            "ru": ["Соната ля мажор, FWV 8"],
-            "en": ["Sonata in A major, FWV 8"]
+            "ru": ["Вариация № 18 из «Рапсодии на тему Паганини»", "«Вокализ»"],
+            "en": ["Variation No. 18 from Rhapsody on a Theme of Paganini", "Vocalise"]
           }
         },
         {
-          "composer": { "ru": "Эдвард Григ", "en": "Edvard Grieg" },
+          "composer": { "ru": "Ф. Крейслер", "en": "F. Kreisler" },
           "works": {
-            "ru": ["Соната № 3 до минор, op. 45"],
-            "en": ["Sonata No. 3 in C minor, Op. 45"]
+            "ru": ["«Маленький венский марш»", "«Цыганка»", "«Прелюдия и аллегро» в стиле Пуньяни", "Три старинных венских вальса: «Муки любви», «Радость любви», «Прекрасный розмарин»"],
+            "en": ["Marche miniature viennoise", "La Gitana", "Praeludium and Allegro in the style of Pugnani", "Three Old Viennese Dances: Liebesleid, Liebesfreud, Schön Rosmarin"]
           }
         },
         {
-          "composer": { "ru": "Вольфганг Амадей Моцарт", "en": "Wolfgang Amadeus Mozart" },
+          "composer": { "ru": "Б. Барток", "en": "B. Bartók" },
           "works": {
-            "ru": ["Соната ми минор, K. 304"],
-            "en": ["Sonata in E minor, K. 304"]
+            "ru": ["«6 румынских танцев»"],
+            "en": ["Romanian Folk Dances"]
+          }
+        },
+        {
+          "composer": { "ru": "Г. Динику", "en": "G. Dinicu" },
+          "works": {
+            "ru": ["«Жаворонок»"],
+            "en": ["The Lark (Ciocârlia)"]
+          }
+        },
+        {
+          "composer": { "ru": "С. Прокофьев", "en": "S. Prokofiev" },
+          "works": {
+            "ru": ["Соната для скрипки соло, op. 115"],
+            "en": ["Sonata for solo violin, Op. 115"]
+          }
+        },
+        {
+          "composer": { "ru": "А. Пярт", "en": "A. Pärt" },
+          "works": {
+            "ru": ["Fratres"],
+            "en": ["Fratres"]
+          }
+        },
+        {
+          "composer": { "ru": "Дж. Уильямс", "en": "J. Williams" },
+          "works": {
+            "ru": ["Тема из к/ф «Список Шиндлера»"],
+            "en": ["Theme from Schindler’s List"]
           }
         }
       ]

@@ -93,20 +93,19 @@ const text = (v?: { ru: string; en: string }) => (v ? pick(v, lang).trim() : '')
   .programme__meta dt { color: var(--muted); }
   .programme__meta dd { margin: 0; text-align: right; }
 
-  /* Группы — друг под другом во всю ширину; композиторы внутри группы — в колонки (до трёх, не уже 240px) */
-  .rep-groups { display: flex; flex-direction: column; gap: 44px; }
+  /* Группы (эпохи) — рядом, в три колонки */
+  .rep-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; align-items: start; }
   .rep-group h3 {
     font-size: 13px; font-family: inherit; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
     margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
   }
-  .rep-list { margin: 0; columns: 240px 3; column-gap: 40px; }
-  .rep-list > div { break-inside: avoid; padding-bottom: 20px; }
+  .rep-list { margin: 0; display: flex; flex-direction: column; gap: 16px; }
   .rep-list dt { font-weight: 500; margin-bottom: 4px; }
   .rep-list dd { margin: 0; font-size: 15px; color: var(--muted); }
   .rep-pdf { margin-top: 36px; }
 
   @media (max-width: 900px) {
-    .programmes { grid-template-columns: 1fr; }
+    .programmes, .rep-groups { grid-template-columns: 1fr; }
     .rep-groups { gap: 32px; }
   }
 </style>
