@@ -44,7 +44,8 @@ const links: Link[] = isolated
     ].filter(Boolean) as Link[])
   : ([
       [t('nav.about'), `${home}#about`],
-      [t('nav.concerts'), localizePath('/concerts', lang), '/concerts'],
+      // «Концерты» — к афише на главной: со страницы концертов нет пути назад, туда ведёт только «Все концерты →» под афишей
+      [t('nav.concerts'), `${home}#concerts`],
       hasMedia && [t('nav.media'), `${home}#media`],
       hasGallery && [t('nav.gallery'), `${home}#gallery`],
       [t('nav.lessons'), localizePath('/lessons', lang), '/lessons'],
