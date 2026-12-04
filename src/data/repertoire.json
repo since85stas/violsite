@@ -147,6 +147,13 @@
             "ru": ["Тема из к/ф «Список Шиндлера»"],
             "en": ["Theme from Schindler’s List"]
           }
+        },
+        {
+          "composer": { "ru": "Карлос Гардель", "en": "Carlos Gardel" },
+          "works": {
+            "ru": ["Танго «Por una cabeza» из к/ф «Запах женщины»"],
+            "en": ["Tango “Por una cabeza” from Scent of a Woman"]
+          }
         }
       ]
     },
