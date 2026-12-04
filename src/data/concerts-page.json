@@ -1,5 +1,5 @@
 {
-  "_comment": "Отдельная страница /concerts/: заголовки, описание и вступление. Афиша — из Google Таблицы, как на главной. Программы и репертуар — src/data/repertoire.json.",
+  "_comment": "Отдельная страница /concerts/: заголовок вкладки, описание и первый экран (hero — как на главной, с портретом, но про концерты). Афиша — из Google Таблицы, как на главной. Программы и репертуар — src/data/repertoire.json.",
   "title": {
     "ru": "Концерты — Елена Шпагина, барочная и современная скрипка",
     "en": "Concerts — Elena Shpagina, Baroque and modern violin"
@@ -8,13 +8,26 @@
     "ru": "Афиша концертов скрипачки Елены Шпагиной: сольные программы, камерная музыка и концерты с оркестром. Программы, репертуар, видео и контакты для организаторов.",
     "en": "Concert schedule of violinist Elena Shpagina: solo recitals, chamber music and concertos with orchestra. Programmes, repertoire, videos and contacts for presenters."
   },
-  "h1": {
-    "ru": "Концерты Елены Шпагиной",
-    "en": "Elena Shpagina — concerts"
+  "crumb": {
+    "ru": "Концерты",
+    "en": "Concerts"
   },
-  "intro": {
-    "ru": "Барочная и современная скрипка: сольные программы, камерная музыка и концерты с оркестром. Солистка ансамблей старинной музыки «La Campanella» и «Collegium Musicum».",
-    "en": "Baroque and modern violin: solo recitals, chamber music and concertos with orchestra. Soloist with the early music ensembles La Campanella and Collegium Musicum."
+  "hero": {
+    "eyebrow": { "ru": "Скрипачка · концерты", "en": "Violinist · concerts" },
+    "tagline": {
+      "ru": "Барочная и современная скрипка: сольные программы, камерная музыка и концерты с оркестром.",
+      "en": "Baroque and modern violin: solo recitals, chamber music and concertos with orchestra."
+    },
+    "lead": {
+      "ru": "Солистка ансамблей старинной музыки «La Campanella» и «Collegium Musicum».",
+      "en": "Soloist with the early music ensembles La Campanella and Collegium Musicum."
+    },
+    "ctaConcerts": { "ru": "Афиша концертов", "en": "Concert schedule" },
+    "ctaInvite": { "ru": "Пригласить на концерт", "en": "Invite to perform" },
+    "quickMsg": {
+      "ru": "Здравствуйте, Елена! Хотим пригласить вас выступить на концерте.",
+      "en": "Hello Elena! We would like to invite you to perform at a concert."
+    }
   },
   "more": {
     "ru": "Все концерты",

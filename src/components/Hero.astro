@@ -1,20 +1,34 @@
 ---
 // Первый экран во всю ширину: портрет у левого края на продолженном студийном фоне; справа подпись, имя, лид, кнопки, ближайший концерт.
 // Портрет — первый файл из src/assets/portrait/ (jpg/png/webp). Нет файла — заглушка.
+// На странице концертов (concerts) — тот же экран, но тексты и кнопки про концерты (src/data/concerts-page.json → hero).
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { type Lang, useTranslations, pick } from '../i18n/ui';
 import site from '../data/site.json';
+import concertsPage from '../data/concerts-page.json';
 import type { Concert } from '../lib/concerts';
 import { demoPortrait, unsplashUrl, unsplashSrcset } from '../lib/demo-photos';
 
-interface Props { lang: Lang; next?: Concert }
-const { lang, next } = Astro.props;
+interface Props { lang: Lang; next?: Concert; concerts?: boolean }
+const { lang, next, concerts = false } = Astro.props;
 const t = useTranslations(lang);
 const name = pick(site.name, lang);
+const ch = concertsPage.hero;
+const text = concerts
+  ? {
+      eyebrow: pick(ch.eyebrow, lang), tagline: pick(ch.tagline, lang), lead: pick(ch.lead, lang), quickMsg: pick(ch.quickMsg, lang),
+      primary: { href: '#concerts', label: pick(ch.ctaConcerts, lang) },
+      secondary: { href: '#organizers', label: pick(ch.ctaInvite, lang) },
+    }
+  : {
+      eyebrow: t('hero.eyebrow'), tagline: pick(site.tagline, lang), lead: pick(site.lead, lang), quickMsg: t('hero.quickMsg'),
+      primary: { href: '#lessons', label: t('hero.ctaLessons') },
+      secondary: { href: '#concerts', label: t('hero.ctaConcerts') },
+    };
 
 // Быстрая запись: ссылки сразу открывают мессенджер с готовой фразой; отправляет сам посетитель.
-const quickMsg = encodeURIComponent(t('hero.quickMsg'));
+const quickMsg = encodeURIComponent(text.quickMsg);
 const waDigits = site.contacts.whatsapp.replace(/\D/g, '');
 const tgUser = site.contacts.telegram.replace(/^@/, '');
 
@@ -60,14 +74,14 @@ const nextDate = next
     <div class="hero__text">
       <!-- Подпись входит в h1: поисковик читает заголовок целиком («Скрипачка · концерты · уроки скрипки Елена Шпагина»), а выглядит как раньше -->
       <h1 class="hero__title">
-        <span class="eyebrow">{t('hero.eyebrow')}</span>{' '}
+        <span class="eyebrow">{text.eyebrow}</span>{' '}
         <span class="hero__name">{name}</span>
       </h1>
-      <p class="hero__tagline">{pick(site.tagline, lang)}</p>
-      <p class="hero__lead">{pick(site.lead, lang)}</p>
+      <p class="hero__tagline">{text.tagline}</p>
+      <p class="hero__lead">{text.lead}</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#lessons">{t('hero.ctaLessons')}</a>
-        <a class="btn" href="#concerts">{t('hero.ctaConcerts')}</a>
+        <a class="btn btn--primary" href={text.primary.href}>{text.primary.label}</a>
+        <a class="btn" href={text.secondary.href}>{text.secondary.label}</a>
       </div>
       {(waDigits || tgUser) && (
         <div class="hero__quick">
