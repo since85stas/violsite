@@ -1,16 +1,18 @@
 ---
+// Подвал. На изолированной странице концертов (/concerts/) ссылки на политику нет: с неё не уводим на остальной сайт
+// (формы и сбора данных там нет).
 import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; path?: string }
+const { lang, path } = Astro.props;
 const t = useTranslations(lang);
 const year = new Date().getFullYear();
 ---
 <footer class="footer">
   <div class="wrap footer__inner">
     <span>© {year} {pick(site.name, lang)}</span>
-    <a href={localizePath('/privacy', lang)}>{t('footer.privacy')}</a>
+    {path !== '/concerts' && <a href={localizePath('/privacy', lang)}>{t('footer.privacy')}</a>}
   </div>
 </footer>
 

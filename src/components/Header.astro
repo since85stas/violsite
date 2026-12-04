@@ -1,11 +1,14 @@
 ---
 // Шапка: логотип, якорное меню, переключатель языка, кнопка записи.
 // Закреплена сверху при прокрутке. До 900px меню прячется в бургер.
+// Страница концертов (/concerts/) — отдельная, для организаторов: логотип и меню ведут только к её же разделам,
+// ссылок на главную и уроки нет (переключатель языка — на ту же страницу на другом языке).
 import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 import concertsPage from '../data/concerts-page.json';
 import { allVideos } from '../lib/video';
 import { hasGalleryPhotos } from '../lib/gallery';
+import { programmes, repertoire } from '../lib/repertoire';
 import { logoMarkup, LOGO_VIEWBOX } from '../lib/logo';
 
 interface Props { lang: Lang; path: string }
@@ -16,39 +19,49 @@ const otherLang: Lang = lang === 'ru' ? 'en' : 'ru';
 const otherHref = localizePath(path, otherLang);
 const mark = logoMarkup('hdr-logo', { accent: 'var(--accent)', ink: 'var(--ink)' });
 
-// «Уроки» и «Концерты» ведут на отдельные страницы, остальные пункты — к разделам главной
-const pages: Record<string, string> = { lessons: '/lessons', concerts: '/concerts' };
-// На странице концертов есть свои «О себе», «Видео», «Галерея», «Организаторам» — ссылки ведут к ним, а не на главную
-const onPage = path === '/concerts' ? new Set(['about', 'media', 'gallery', 'organizers']) : new Set<string>();
+const isolated = path === '/concerts';
+const logoHref = isolated ? localizePath('/concerts', lang) : home;
+
 // Главная кнопка: на странице концертов — «Пригласить» (к контактам для организаторов), на остальных — запись на урок
-const cta = path === '/concerts'
+const cta = isolated
   ? { href: '#organizers', label: pick(concertsPage.invite, lang) }
   : { href: `${home}#lessons`, label: t('nav.book') };
 
-const links = [
-  ['about', t('nav.about')],
-  ['concerts', t('nav.concerts')],
-  ['media', t('nav.media')],
-  ['gallery', t('nav.gallery')],
-  ['lessons', t('nav.lessons')],
-  ['organizers', t('nav.organizers')],
-].filter(([id]) => (id !== 'media' || allVideos.length > 0) && (id !== 'gallery' || hasGalleryPhotos()));
+const hasMedia = allVideos.length > 0;
+const hasGallery = hasGalleryPhotos();
+const repAnchor = programmes.items.length > 0 ? '#programmes' : repertoire.items.length > 0 ? '#repertoire' : '';
+
+// [подпись, ссылка, путь страницы для aria-current]
+type Link = [string, string, string?];
+const links: Link[] = isolated
+  ? ([
+      [t('nav.concerts'), '#concerts'],
+      [t('nav.about'), '#about'],
+      repAnchor && [t('rep.eyebrow'), repAnchor],
+      hasMedia && [t('nav.media'), '#media'],
+      hasGallery && [t('nav.gallery'), '#gallery'],
+      [t('nav.organizers'), '#organizers'],
+    ].filter(Boolean) as Link[])
+  : ([
+      [t('nav.about'), `${home}#about`],
+      [t('nav.concerts'), localizePath('/concerts', lang), '/concerts'],
+      hasMedia && [t('nav.media'), `${home}#media`],
+      hasGallery && [t('nav.gallery'), `${home}#gallery`],
+      [t('nav.lessons'), localizePath('/lessons', lang), '/lessons'],
+      [t('nav.organizers'), `${home}#organizers`],
+    ].filter(Boolean) as Link[]);
 ---
 <header class="header" data-header>
   <div class="wrap header__inner">
-    <a class="header__logo" href={home}>
+    <a class="header__logo" href={logoHref}>
       <svg class="header__mark" viewBox={LOGO_VIEWBOX} aria-hidden="true" focusable="false" set:html={mark} />
       <span>{pick(site.name, lang)}</span>
     </a>
 
     <nav class="header__nav" id="site-nav" aria-label={t('nav.menu')} data-nav>
       <ul class="header__links">
-        {links.map(([id, label]) => (
-          <li>
-            {pages[id]
-              ? <a href={localizePath(pages[id], lang)} aria-current={path === pages[id] ? 'page' : undefined}>{label}</a>
-              : <a href={onPage.has(id) ? `#${id}` : `${home}#${id}`}>{label}</a>}
-          </li>
+        {links.map(([label, href, page]) => (
+          <li><a href={href} aria-current={page && path === page ? 'page' : undefined}>{label}</a></li>
         ))}
       </ul>
       <div class="header__mobile-extra">
