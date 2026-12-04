@@ -14,6 +14,8 @@ export interface Programme {
 
 export interface RepertoireGroup {
   title: Localized;
+  /** Выделить группу цветом (барокко) */
+  highlight?: boolean;
   items: { composer: Localized; works: { ru: string[]; en: string[] } }[];
 }
 
