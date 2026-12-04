@@ -215,6 +215,13 @@
             "ru": ["Соната для скрипки соло, op. 115"],
             "en": ["Sonata for solo violin, Op. 115"]
           }
+        },
+        {
+          "composer": { "ru": "Дмитрий Шостакович", "en": "Dmitri Shostakovich" },
+          "works": {
+            "ru": ["Соната для скрипки и фортепиано, op. 134"],
+            "en": ["Sonata for violin and piano, Op. 134"]
+          }
         }
       ]
     }
