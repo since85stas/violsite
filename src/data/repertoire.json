@@ -1,5 +1,42 @@
 {
   "_comment": "Страница /concerts/: готовые программы и репертуар. Заполняется словами Елены, ничего не придумывать. Пустой список — раздел на сайте не показывается (на тестовом сайте и при разработке вместо него — пример из repertoire.sample.json с пометкой «пример»). Программа: title — название, lineup — состав, duration — длительность, text — пара строк о программе (lineup, duration, text можно оставить пустыми). Репертуар: группы (по эпохам или как удобно), в каждой — композитор и произведения; works — массив строк, каждое произведение с новой строки.",
-  "programmes": [],
+  "programmes": [
+    {
+      "title": { "ru": "А. Вивальди. «Времена года»", "en": "A. Vivaldi. The Four Seasons" },
+      "lineup": { "ru": "Скрипка и клавесин", "en": "Violin and harpsichord" },
+      "duration": { "ru": "60–70 минут", "en": "60–70 minutes" },
+      "text": {
+        "ru": "Знаменитый цикл в камерном переложении для барочной скрипки и клавесина (органа).",
+        "en": "The famous cycle in a chamber arrangement for Baroque violin and harpsichord (or organ)."
+      }
+    },
+    {
+      "title": { "ru": "«Приключения итальянцев»", "en": "Italian Adventures" },
+      "lineup": { "ru": "Скрипка и клавесин", "en": "Violin and harpsichord" },
+      "duration": { "ru": "60–70 минут", "en": "60–70 minutes" },
+      "text": {
+        "ru": "Виртуозная музыка итальянского барокко с увлекательным рассказом о композиторах: Вивальди, Скарлатти, Корелли, Пандольфи Меалли, Маттейс.",
+        "en": "Virtuoso music of the Italian Baroque, with engaging stories about the composers: Vivaldi, Scarlatti, Corelli, Pandolfi Mealli, Matteis."
+      }
+    },
+    {
+      "title": { "ru": "«Русский XVIII век»", "en": "The Russian 18th Century" },
+      "lineup": { "ru": "Скрипка и клавесин", "en": "Violin and harpsichord" },
+      "duration": { "ru": "60–70 минут", "en": "60–70 minutes" },
+      "text": {
+        "ru": "Редкая и душевная программа русской барочной и раннеклассической музыки: Хандошкин, Бортнянский, Березовский, Прач.",
+        "en": "A rare and heartfelt programme of Russian Baroque and early Classical music: Khandoshkin, Bortniansky, Berezovsky, Pratsch."
+      }
+    },
+    {
+      "title": { "ru": "«Барочный бестиарий»", "en": "A Baroque Bestiary" },
+      "lineup": { "ru": "Скрипка и клавесин", "en": "Violin and harpsichord" },
+      "duration": { "ru": "60–70 минут", "en": "60–70 minutes" },
+      "text": {
+        "ru": "Музыкальные шутки и звукоподражания животных и птиц: Бибер, Шмельцер, Телеман, Куперен.",
+        "en": "Musical jokes and imitations of animals and birds: Biber, Schmelzer, Telemann, Couperin."
+      }
+    }
+  ],
   "repertoire": []
 }
