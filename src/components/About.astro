@@ -1,13 +1,16 @@
 ---
 // О себе: биография слева, блок цифр справа, под ними — лента «Сцены и фестивали».
+// На странице концертов (concerts) — без абзаца и цифр про уроки (about.json → concertsParagraphs, teaching).
 import { type Lang, useTranslations, pick } from '../i18n/ui';
 import about from '../data/about.json';
 import Venues from './Venues.astro';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; concerts?: boolean }
+const { lang, concerts = false } = Astro.props;
 const t = useTranslations(lang);
-const [first, ...rest] = pick(about.paragraphs, lang);
+const paragraphs = pick(about.paragraphs, lang);
+const [first, ...rest] = concerts ? paragraphs.slice(0, about.concertsParagraphs) : paragraphs;
+const facts = concerts ? about.facts.filter((f) => !('teaching' in f && f.teaching)) : about.facts;
 ---
 <section class="section" id="about">
   <div class="wrap about">
@@ -27,7 +30,7 @@ const [first, ...rest] = pick(about.paragraphs, lang);
       )}
     </div>
     <dl class="about__facts">
-      {about.facts.map((f) => (
+      {facts.map((f) => (
         <div class="about__fact">
           <dt>{pick(f.label, lang)}</dt>
           <dd>{f.value}</dd>

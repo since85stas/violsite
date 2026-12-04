@@ -1,0 +1,81 @@
+{
+  "_comment": "ПРИМЕР заполнения repertoire.json — показывается только на тестовом сайте и при разработке, пока repertoire.json пустой. На живой сайт не попадает.",
+  "programmes": [
+    {
+      "title": { "ru": "Бах: сонаты и партиты для скрипки соло", "en": "Bach: sonatas and partitas for solo violin" },
+      "lineup": { "ru": "Скрипка соло", "en": "Solo violin" },
+      "duration": { "ru": "70 минут", "en": "70 minutes" },
+      "text": {
+        "ru": "Сольная программа на барочной скрипке: соната соль минор, партита ре минор с Чаконой.",
+        "en": "A solo programme on Baroque violin: Sonata in G minor and Partita in D minor with the Chaconne."
+      }
+    },
+    {
+      "title": { "ru": "Итальянское барокко: Корелли, Вивальди, Тартини", "en": "Italian Baroque: Corelli, Vivaldi, Tartini" },
+      "lineup": { "ru": "Скрипка и клавесин", "en": "Violin and harpsichord" },
+      "duration": { "ru": "60 минут", "en": "60 minutes" },
+      "text": {
+        "ru": "Сонаты итальянских мастеров — от Корелли до «Дьявольской трели» Тартини.",
+        "en": "Sonatas by Italian masters, from Corelli to Tartini’s “Devil’s Trill”."
+      }
+    },
+    {
+      "title": { "ru": "Вивальди: «Времена года»", "en": "Vivaldi: The Four Seasons" },
+      "lineup": { "ru": "Скрипка и камерный оркестр", "en": "Violin and chamber orchestra" },
+      "duration": { "ru": "45 минут", "en": "45 minutes" },
+      "text": { "ru": "", "en": "" }
+    }
+  ],
+  "repertoire": [
+    {
+      "title": { "ru": "Барокко", "en": "Baroque" },
+      "items": [
+        {
+          "composer": { "ru": "И. С. Бах", "en": "J. S. Bach" },
+          "works": {
+            "ru": ["Сонаты и партиты для скрипки соло, BWV 1001–1006", "Сонаты для скрипки и клавесина, BWV 1014–1019"],
+            "en": ["Sonatas and partitas for solo violin, BWV 1001–1006", "Sonatas for violin and harpsichord, BWV 1014–1019"]
+          }
+        },
+        {
+          "composer": { "ru": "А. Корелли", "en": "A. Corelli" },
+          "works": { "ru": ["Сонаты для скрипки, op. 5"], "en": ["Violin sonatas, Op. 5"] }
+        },
+        {
+          "composer": { "ru": "А. Вивальди", "en": "A. Vivaldi" },
+          "works": { "ru": ["«Времена года»", "Концерты из цикла L’estro armonico, op. 3"], "en": ["The Four Seasons", "Concertos from L’estro armonico, Op. 3"] }
+        },
+        {
+          "composer": { "ru": "Г. Ф. Телеман", "en": "G. P. Telemann" },
+          "works": { "ru": ["12 фантазий для скрипки соло"], "en": ["12 Fantasias for solo violin"] }
+        }
+      ]
+    },
+    {
+      "title": { "ru": "Классика и романтизм", "en": "Classical and Romantic" },
+      "items": [
+        {
+          "composer": { "ru": "В. А. Моцарт", "en": "W. A. Mozart" },
+          "works": { "ru": ["Концерты для скрипки с оркестром № 3–5"], "en": ["Violin concertos Nos. 3–5"] }
+        },
+        {
+          "composer": { "ru": "Л. ван Бетховен", "en": "L. van Beethoven" },
+          "works": { "ru": ["Сонаты для скрипки и фортепиано № 5 и № 9"], "en": ["Violin sonatas Nos. 5 and 9"] }
+        }
+      ]
+    },
+    {
+      "title": { "ru": "XX–XXI век", "en": "20th–21st century" },
+      "items": [
+        {
+          "composer": { "ru": "С. Прокофьев", "en": "S. Prokofiev" },
+          "works": { "ru": ["Соната для скрипки соло, op. 115"], "en": ["Sonata for solo violin, Op. 115"] }
+        },
+        {
+          "composer": { "ru": "А. Пярт", "en": "A. Pärt" },
+          "works": { "ru": ["Fratres"], "en": ["Fratres"] }
+        }
+      ]
+    }
+  ]
+}

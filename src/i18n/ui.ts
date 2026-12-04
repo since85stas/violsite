@@ -109,6 +109,13 @@ export const ui = {
     'org.presskit': 'Пресс-кит (PDF)',
     'org.repertoire': 'Репертуар (PDF)',
 
+    'rep.eyebrow': 'Репертуар',
+    'rep.programmes': 'Концертные программы',
+    'rep.title': 'Репертуар',
+    'rep.lineup': 'Состав',
+    'rep.duration': 'Длительность',
+    'rep.sample': 'Пример заполнения — виден только на тестовом сайте. Заменить репертуаром Елены в src/data/repertoire.json.',
+
     'footer.privacy': 'Политика конфиденциальности',
     'lang.switch': 'English',
   },
@@ -212,6 +219,13 @@ export const ui = {
     'org.title': 'Concert engagements',
     'org.presskit': 'Press kit (PDF)',
     'org.repertoire': 'Repertoire (PDF)',
+
+    'rep.eyebrow': 'Repertoire',
+    'rep.programmes': 'Concert programmes',
+    'rep.title': 'Repertoire',
+    'rep.lineup': 'Line-up',
+    'rep.duration': 'Duration',
+    'rep.sample': 'Sample content — shown on the test site only. Replace with Elena’s repertoire in src/data/repertoire.json.',
 
     'footer.privacy': 'Privacy policy',
     'lang.switch': 'Русский',

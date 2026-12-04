@@ -1,14 +1,14 @@
 ---
 // Разметка schema.org для поисковиков: кто такая Елена (Person) и что она предлагает (уроки — Service).
-// Концерты (MusicEvent) размечаются отдельно в Concerts.astro.
+// Концерты (MusicEvent) размечаются отдельно в Concerts.astro. На странице концертов уроки (Service) не размечаем: service={false}.
 import { type Lang, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
 import lessons from '../data/lessons.json';
 import { withBase } from '../lib/url';
 import { servedCities } from '../lib/lessons';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; service?: boolean }
+const { lang, service: withService = true } = Astro.props;
 const home = new URL(localizePath('/', lang), Astro.site).href;
 const personId = `${new URL(withBase('/'), Astro.site).href}#person`;
 const other: Lang = lang === 'ru' ? 'en' : 'ru';
@@ -45,4 +45,4 @@ const service = {
   ...(offers.length > 0 && { offers }),
 };
 ---
-<script type="application/ld+json" set:html={JSON.stringify([person, service]).replace(/</g, '\\u003c')} />
+<script type="application/ld+json" set:html={JSON.stringify(withService ? [person, service] : [person]).replace(/</g, '\\u003c')} />

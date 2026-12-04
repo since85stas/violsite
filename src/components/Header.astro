@@ -3,6 +3,7 @@
 // Закреплена сверху при прокрутке. До 900px меню прячется в бургер.
 import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import site from '../data/site.json';
+import concertsPage from '../data/concerts-page.json';
 import { allVideos } from '../lib/video';
 import { hasGalleryPhotos } from '../lib/gallery';
 import { logoMarkup, LOGO_VIEWBOX } from '../lib/logo';
@@ -14,6 +15,15 @@ const home = localizePath('/', lang);
 const otherLang: Lang = lang === 'ru' ? 'en' : 'ru';
 const otherHref = localizePath(path, otherLang);
 const mark = logoMarkup('hdr-logo', { accent: 'var(--accent)', ink: 'var(--ink)' });
+
+// «Уроки» и «Концерты» ведут на отдельные страницы, остальные пункты — к разделам главной
+const pages: Record<string, string> = { lessons: '/lessons', concerts: '/concerts' };
+// На странице концертов есть свои «О себе», «Видео», «Галерея», «Организаторам» — ссылки ведут к ним, а не на главную
+const onPage = path === '/concerts' ? new Set(['about', 'media', 'gallery', 'organizers']) : new Set<string>();
+// Главная кнопка: на странице концертов — «Пригласить» (к контактам для организаторов), на остальных — запись на урок
+const cta = path === '/concerts'
+  ? { href: '#organizers', label: pick(concertsPage.invite, lang) }
+  : { href: `${home}#lessons`, label: t('nav.book') };
 
 const links = [
   ['about', t('nav.about')],
@@ -35,15 +45,14 @@ const links = [
       <ul class="header__links">
         {links.map(([id, label]) => (
           <li>
-            {/* «Уроки» ведёт на отдельную страницу уроков, остальные пункты — к разделам главной */}
-            {id === 'lessons'
-              ? <a href={localizePath('/lessons', lang)} aria-current={path === '/lessons' ? 'page' : undefined}>{label}</a>
-              : <a href={`${home}#${id}`}>{label}</a>}
+            {pages[id]
+              ? <a href={localizePath(pages[id], lang)} aria-current={path === pages[id] ? 'page' : undefined}>{label}</a>
+              : <a href={onPage.has(id) ? `#${id}` : `${home}#${id}`}>{label}</a>}
           </li>
         ))}
       </ul>
       <div class="header__mobile-extra">
-        <a class="btn btn--primary" href={`${home}#lessons`}>{t('nav.book')}</a>
+        <a class="btn btn--primary" href={cta.href}>{cta.label}</a>
         <a class="header__lang-full" href={otherHref} hreflang={otherLang} lang={otherLang}>{t('lang.switch')}</a>
       </div>
     </nav>
@@ -52,7 +61,7 @@ const links = [
       <a class="header__lang" href={otherHref} hreflang={otherLang} lang={otherLang} aria-label={t('lang.switch')}>
         {otherLang.toUpperCase()}
       </a>
-      <a class="btn btn--primary header__cta" href={`${home}#lessons`}>{t('nav.book')}</a>
+      <a class="btn btn--primary header__cta" href={cta.href}>{cta.label}</a>
       <button class="header__burger" type="button" aria-controls="site-nav" aria-expanded="false" data-burger>
         <span class="sr-only">{t('nav.menu')}</span>
         <span class="header__burger-lines" aria-hidden="true"></span>

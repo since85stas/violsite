@@ -1,0 +1,107 @@
+---
+// Страница концертов: готовые концертные программы (карточки) и репертуар по группам.
+// Данные — src/data/repertoire.json; пустой список — раздел не показывается
+// (на тестовом сайте и при разработке — пример с пометкой, см. src/lib/repertoire.ts).
+// Кнопка PDF — только если файл репертуара лежит в public/ (site.json → files.repertoire).
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { type Lang, useTranslations, pick } from '../i18n/ui';
+import site from '../data/site.json';
+import { programmes, repertoire } from '../lib/repertoire';
+import { withBase } from '../lib/url';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const pdf = site.files.repertoire && existsSync(join(process.cwd(), 'public', site.files.repertoire)) ? site.files.repertoire : '';
+const text = (v?: { ru: string; en: string }) => (v ? pick(v, lang).trim() : '');
+---
+{programmes.items.length > 0 && (
+  <section class="section section--soft" id="programmes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">{t('rep.eyebrow')}</div>
+        <h2>{t('rep.programmes')}</h2>
+        {programmes.sample && <p class="rep-sample">{t('rep.sample')}</p>}
+      </div>
+      <ul class="programmes">
+        {programmes.items.map((p) => (
+          <li class="programme">
+            <h3>{pick(p.title, lang)}</h3>
+            {text(p.text) && <p class="muted">{text(p.text)}</p>}
+            {(text(p.lineup) || text(p.duration)) && (
+              <dl class="programme__meta">
+                {text(p.lineup) && <div><dt>{t('rep.lineup')}</dt><dd>{text(p.lineup)}</dd></div>}
+                {text(p.duration) && <div><dt>{t('rep.duration')}</dt><dd>{text(p.duration)}</dd></div>}
+              </dl>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+{repertoire.items.length > 0 && (
+  <section class="section" id="repertoire">
+    <div class="wrap">
+      <div class="sec-head">
+        {programmes.items.length === 0 && <div class="eyebrow">{t('rep.eyebrow')}</div>}
+        <h2>{t('rep.title')}</h2>
+        {repertoire.sample && <p class="rep-sample">{t('rep.sample')}</p>}
+      </div>
+      <div class="rep-groups">
+        {repertoire.items.map((g) => (
+          <div class="rep-group">
+            <h3>{pick(g.title, lang)}</h3>
+            <dl class="rep-list">
+              {g.items.map((i) => (
+                <div>
+                  <dt>{pick(i.composer, lang)}</dt>
+                  {pick(i.works, lang).map((w) => <dd>{w}</dd>)}
+                </div>
+              ))}
+            </dl>
+          </div>
+        ))}
+      </div>
+      {pdf && (
+        <a class="btn rep-pdf" href={withBase(pdf)} target="_blank" rel="noopener">{t('org.repertoire')}</a>
+      )}
+    </div>
+  </section>
+)}
+
+<style>
+  .rep-sample {
+    font-size: 14px; padding: 10px 14px; border: 1px dashed var(--accent); border-radius: 8px; color: var(--accent);
+  }
+
+  .programmes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .programme {
+    display: flex; flex-direction: column; gap: 12px; padding: 26px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--bg);
+  }
+  .programme h3 { font-size: 22px; line-height: 1.25; margin: 0; }
+  .programme p { margin: 0; font-size: 15px; }
+  .programme__meta { margin: auto 0 0; padding-top: 12px; border-top: 1px solid var(--line); display: grid; gap: 6px; font-size: 14px; }
+  .programme__meta div { display: flex; justify-content: space-between; gap: 12px; }
+  .programme__meta dt { color: var(--muted); }
+  .programme__meta dd { margin: 0; text-align: right; }
+
+  .rep-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; align-items: start; }
+  .rep-group h3 {
+    font-size: 13px; font-family: inherit; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+    margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+  }
+  .rep-list { margin: 0; display: flex; flex-direction: column; gap: 16px; }
+  .rep-list dt { font-weight: 500; margin-bottom: 4px; }
+  .rep-list dd { margin: 0; font-size: 15px; color: var(--muted); }
+  .rep-pdf { margin-top: 36px; }
+
+  @media (max-width: 900px) {
+    .programmes, .rep-groups { grid-template-columns: 1fr; }
+    .rep-groups { gap: 32px; }
+  }
+</style>

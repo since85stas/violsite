@@ -1,5 +1,6 @@
 {
-  "_comment": "Последний абзац (личный) — ТЕСТОВЫЙ, заменить словами Елены.",
+  "_comment": "Последний абзац (личный) — ТЕСТОВЫЙ, заменить словами Елены. На странице концертов (/concerts/) показываются только первые concertsParagraphs абзацев (без слов об уроках) и цифры без teaching: true.",
+  "concertsParagraphs": 3,
   "title": { "ru": "Скрипка — это разговор", "en": "The violin is a conversation" },
   "paragraphs": {
     "ru": [
@@ -17,8 +18,8 @@
   },
   "facts": [
     { "value": "500+", "label": { "ru": "концертов", "en": "concerts" } },
-    { "value": "15", "label": { "ru": "лет преподавания", "en": "years of teaching" } },
+    { "value": "15", "label": { "ru": "лет преподавания", "en": "years of teaching" }, "teaching": true },
     { "value": "100+", "label": { "ru": "фестивалей", "en": "festivals" } },
-    { "value": "50+", "label": { "ru": "учеников", "en": "students" } }
+    { "value": "50+", "label": { "ru": "учеников", "en": "students" }, "teaching": true }
   ]
 }

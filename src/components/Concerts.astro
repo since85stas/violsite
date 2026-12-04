@@ -1,22 +1,26 @@
 ---
 // Афиша: вкладки «Предстоящие / Прошедшие», карточки концертов, JSON-LD MusicEvent.
+// На главной — с заголовком h2 и ссылкой на страницу концертов; на /concerts/ (standalone) — с h1, «хлебными крошками»
+// и всеми прошедшими концертами.
 // Списки рендерятся при сборке (SEO, работа без JS). В браузере скрипт скачивает
 // опубликованную Google Таблицу (CSV) тем же разборщиком и перерисовывает списки;
 // если таблица недоступна — остаётся версия со сборки, а прошедшие концерты
 // переносятся в «Прошедшие» по сегодняшней дате.
-import { type Lang, useTranslations, pick } from '../i18n/ui';
+import { type Lang, useTranslations, localizePath, pick } from '../i18n/ui';
 import { CONCERT_TYPES, type Concert } from '../lib/concerts';
 import { hasDetails } from '../lib/concerts-csv';
 import { calendarId, googleCalendarUrl } from '../lib/calendar';
 import { withBase } from '../lib/url';
 import site from '../data/site.json';
+import page from '../data/concerts-page.json';
 
-interface Props { lang: Lang; upcoming: Concert[]; past: Concert[] }
-const { lang, upcoming, past } = Astro.props;
+interface Props { lang: Lang; upcoming: Concert[]; past: Concert[]; standalone?: boolean }
+const { lang, upcoming, past, standalone = false } = Astro.props;
 const t = useTranslations(lang);
 const locale = lang === 'ru' ? 'ru-RU' : 'en-GB';
-const PAST_LIMIT = 12;
-const PAST_VISIBLE = 3; // остальные прошедшие — по кнопке «Показать все»
+// На главной — последние 12 прошедших, на странице концертов — все (до 200)
+const PAST_LIMIT = standalone ? 200 : 12;
+const PAST_VISIBLE = standalone ? 6 : 3; // остальные прошедшие — по кнопке «Показать все»
 
 const parts = (c: Concert) => {
   const d = new Date(`${c.date}T12:00:00`);
@@ -40,7 +44,7 @@ const csvUrl = /^https?:\/\//i.test(import.meta.env.CONCERTS_CSV_URL ?? '') ? im
 const calOpts = {
   performer: pick(site.name, lang),
   concertWord: t('concerts.concertWord'),
-  pageUrl: new URL(withBase(lang === 'ru' ? '/#concerts' : '/en/#concerts'), Astro.site).toString(),
+  pageUrl: new URL(localizePath('/concerts', lang), Astro.site).toString(),
 };
 const calBase = withBase('/calendar/');
 
@@ -76,9 +80,18 @@ const jsonLd = upcoming.map((c) => ({
 ---
 <section class="section section--soft" id="concerts" data-concerts data-labels={JSON.stringify(labels)} data-csv={csvUrl || undefined}>
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head concerts-head">
+      {standalone && (
+        <nav class="crumbs" aria-label={t('lessons.crumbs')}>
+          <a href={localizePath('/', lang)}>{pick(site.name, lang)}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t('nav.concerts')}</span>
+        </nav>
+      )}
       <div class="eyebrow">{t('concerts.eyebrow')}</div>
-      <h2>{t('concerts.title')}</h2>
+      {standalone ? <h1>{pick(page.h1, lang)}</h1> : <h2>{t('concerts.title')}</h2>}
+      {standalone && <p class="muted">{pick(page.intro, lang)}</p>}
+      {!standalone && <a class="concerts-more" href={localizePath('/concerts', lang)}>{pick(page.more, lang)} →</a>}
     </div>
 
     <div class="tabs" role="tablist" aria-label={t('concerts.title')} data-concert-tabs>
@@ -178,6 +191,13 @@ const jsonLd = upcoming.map((c) => ({
 
 <style is:global>
   /* global — потому что карточки перерисовывает скрипт, а у созданных им элементов нет scoped-атрибутов Astro */
+  #concerts .concerts-head p { max-width: 62ch; }
+  #concerts .crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+  #concerts .crumbs a { color: inherit; text-decoration: none; }
+  #concerts .crumbs a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  #concerts .concerts-more { align-self: flex-start; color: var(--accent); font-weight: 500; text-underline-offset: 4px; }
+  #concerts .concerts-more:hover { text-decoration-thickness: 2px; }
+
   #concerts .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
   #concerts .tab {
     padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line);

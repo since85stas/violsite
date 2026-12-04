@@ -1,0 +1,27 @@
+{
+  "_comment": "Отдельная страница /concerts/: заголовки, описание и вступление. Афиша — из Google Таблицы, как на главной. Программы и репертуар — src/data/repertoire.json.",
+  "title": {
+    "ru": "Концерты — Елена Шпагина, барочная и современная скрипка",
+    "en": "Concerts — Elena Shpagina, Baroque and modern violin"
+  },
+  "description": {
+    "ru": "Афиша концертов скрипачки Елены Шпагиной: сольные программы, камерная музыка и концерты с оркестром. Программы, репертуар, видео и контакты для организаторов.",
+    "en": "Concert schedule of violinist Elena Shpagina: solo recitals, chamber music and concertos with orchestra. Programmes, repertoire, videos and contacts for presenters."
+  },
+  "h1": {
+    "ru": "Концерты Елены Шпагиной",
+    "en": "Elena Shpagina — concerts"
+  },
+  "intro": {
+    "ru": "Барочная и современная скрипка: сольные программы, камерная музыка и концерты с оркестром. Солистка ансамблей старинной музыки «La Campanella» и «Collegium Musicum».",
+    "en": "Baroque and modern violin: solo recitals, chamber music and concertos with orchestra. Soloist with the early music ensembles La Campanella and Collegium Musicum."
+  },
+  "more": {
+    "ru": "Все концерты",
+    "en": "All concerts"
+  },
+  "invite": {
+    "ru": "Пригласить",
+    "en": "Invite"
+  }
+}

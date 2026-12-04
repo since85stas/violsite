@@ -1,0 +1,42 @@
+---
+// Отдельная страница концертов /concerts/ — для слушателей и организаторов, без уроков и отзывов учеников.
+// Свои title, описание и h1 (src/data/concerts-page.json). Сверху — вся афиша, ниже — биография без абзаца об уроках,
+// программы и репертуар (src/data/repertoire.json), видео, фото и контакты для организаторов.
+import Base from '../layouts/Base.astro';
+import Concerts from './Concerts.astro';
+import About from './About.astro';
+import Repertoire from './Repertoire.astro';
+import Media from './Media.astro';
+import Gallery from './Gallery.astro';
+import Organizers from './Organizers.astro';
+import SeoJsonLd from './SeoJsonLd.astro';
+import { type Lang, localizePath, pick } from '../i18n/ui';
+import site from '../data/site.json';
+import page from '../data/concerts-page.json';
+import { loadConcerts, splitByDate } from '../lib/concerts';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { upcoming, past } = splitByDate(await loadConcerts());
+
+const abs = (path: string) => new URL(localizePath(path, lang), Astro.site).href;
+const breadcrumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: pick(site.name, lang), item: abs('/') },
+    { '@type': 'ListItem', position: 2, name: pick(page.h1, lang), item: abs('/concerts') },
+  ],
+};
+---
+<Base lang={lang} path="/concerts" title={pick(page.title, lang)} description={pick(page.description, lang)}>
+  <SeoJsonLd slot="head" lang={lang} service={false} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumbs).replace(/</g, '\\u003c')} />
+
+  <Concerts lang={lang} upcoming={upcoming} past={past} standalone />
+  <About lang={lang} concerts />
+  <Repertoire lang={lang} />
+  <Media lang={lang} />
+  <Gallery lang={lang} />
+  <Organizers lang={lang} />
+</Base>

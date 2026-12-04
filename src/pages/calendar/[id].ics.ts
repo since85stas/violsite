@@ -13,7 +13,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 export const GET: APIRoute<{ concert: Concert }> = ({ props, site: siteUrl }) => {
-  const pageUrl = new URL(withBase('/#concerts'), siteUrl).toString();
+  const pageUrl = new URL(withBase('/concerts/'), siteUrl).toString();
   const body = icsText(props.concert, { performer: site.name.ru, concertWord: 'концерт', pageUrl });
   return new Response(body, { headers: { 'Content-Type': 'text/calendar; charset=utf-8' } });
 };
