@@ -47,5 +47,86 @@
       }
     }
   ],
-  "repertoire": []
+  "repertoire": [
+    {
+      "title": { "ru": "Пьесы для скрипки и фортепиано", "en": "Pieces for violin and piano" },
+      "items": [
+        {
+          "composer": { "ru": "Фриц Крейслер", "en": "Fritz Kreisler" },
+          "works": {
+            "ru": ["«Маленький венский марш»", "«Цыганка»", "«Прелюдия и аллегро» в стиле Пуньяни", "Три старинных венских вальса: «Муки любви», «Радость любви», «Прекрасный розмарин»"],
+            "en": ["Marche miniature viennoise", "La Gitana", "Praeludium and Allegro in the style of Pugnani", "Three Old Viennese Dances: Liebesleid, Liebesfreud, Schön Rosmarin"]
+          }
+        },
+        {
+          "composer": { "ru": "Бела Барток", "en": "Béla Bartók" },
+          "works": {
+            "ru": ["«6 румынских танцев»"],
+            "en": ["Romanian Folk Dances"]
+          }
+        },
+        {
+          "composer": { "ru": "Григораш Динику", "en": "Grigoraș Dinicu" },
+          "works": {
+            "ru": ["«Жаворонок»"],
+            "en": ["The Lark (Ciocârlia)"]
+          }
+        },
+        {
+          "composer": { "ru": "Сергей Рахманинов", "en": "Sergei Rachmaninoff" },
+          "works": {
+            "ru": ["Вариация № 18 из «Рапсодии на тему Паганини»", "«Вокализ»"],
+            "en": ["Variation No. 18 from Rhapsody on a Theme of Paganini", "Vocalise"]
+          }
+        },
+        {
+          "composer": { "ru": "Пабло Сарасате", "en": "Pablo de Sarasate" },
+          "works": {
+            "ru": ["«Интродукция и тарантелла», op. 43", "«Цыганские напевы», op. 20", "«Баскское каприччио», op. 24", "«Хабанера»"],
+            "en": ["Introduction and Tarantella, Op. 43", "Zigeunerweisen, Op. 20", "Caprice basque, Op. 24", "Habanera"]
+          }
+        },
+        {
+          "composer": { "ru": "Пётр Чайковский", "en": "Pyotr Tchaikovsky" },
+          "works": {
+            "ru": ["«Размышление», op. 42 № 1", "«Скерцо», op. 42 № 2", "«Мелодия», op. 42 № 3", "«Меланхолическая серенада», op. 26", "«Русский танец» из балета «Лебединое озеро», op. 20"],
+            "en": ["Méditation, Op. 42 No. 1", "Scherzo, Op. 42 No. 2", "Mélodie, Op. 42 No. 3", "Sérénade mélancolique, Op. 26", "Russian Dance from Swan Lake, Op. 20"]
+          }
+        },
+        {
+          "composer": { "ru": "Генрик Венявский", "en": "Henryk Wieniawski" },
+          "works": {
+            "ru": ["Полонез ре мажор"],
+            "en": ["Polonaise in D major"]
+          }
+        }
+      ]
+    },
+    {
+      "title": { "ru": "Сонаты для скрипки и фортепиано", "en": "Sonatas for violin and piano" },
+      "items": [
+        {
+          "composer": { "ru": "Сезар Франк", "en": "César Franck" },
+          "works": {
+            "ru": ["Соната ля мажор, FWV 8"],
+            "en": ["Sonata in A major, FWV 8"]
+          }
+        },
+        {
+          "composer": { "ru": "Эдвард Григ", "en": "Edvard Grieg" },
+          "works": {
+            "ru": ["Соната № 3 до минор, op. 45"],
+            "en": ["Sonata No. 3 in C minor, Op. 45"]
+          }
+        },
+        {
+          "composer": { "ru": "Вольфганг Амадей Моцарт", "en": "Wolfgang Amadeus Mozart" },
+          "works": {
+            "ru": ["Соната ми минор, K. 304"],
+            "en": ["Sonata in E minor, K. 304"]
+          }
+        }
+      ]
+    }
+  ]
 }
