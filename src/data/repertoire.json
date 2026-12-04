@@ -36,6 +36,15 @@
         "ru": "Музыкальные шутки и звукоподражания животных и птиц: Бибер, Шмельцер, Телеман, Куперен.",
         "en": "Musical jokes and imitations of animals and birds: Biber, Schmelzer, Telemann, Couperin."
       }
+    },
+    {
+      "title": { "ru": "«Фантастический стиль: Бах, Бибер, Букстехуде»", "en": "The Fantastic Style: Bach, Biber, Buxtehude" },
+      "lineup": { "ru": "Скрипка и орган", "en": "Violin and organ" },
+      "duration": { "ru": "60–70 минут", "en": "60–70 minutes" },
+      "text": {
+        "ru": "Stylus phantasticus — искусство барочной импровизации, смелых контрастов, огненной виртуозности и мистической глубины. В диалоге скрипки и органа прозвучат шедевры трех великих мастеров: северная мощь Д. Букстехуде, загадочные сонаты Г. И. фон Бибера и совершенная полифония И. С. Баха. Музыка, в которой строгая форма рождается из полной свободы вдохновения.",
+        "en": "Stylus phantasticus is the art of Baroque improvisation, bold contrasts, fiery virtuosity and mystical depth. In a dialogue between violin and organ, masterpieces by three great composers: the northern power of D. Buxtehude, the enigmatic sonatas of H. I. F. von Biber and the perfect polyphony of J. S. Bach. Music in which strict form is born of complete freedom of inspiration."
+      }
     }
   ],
   "repertoire": []

@@ -16,8 +16,6 @@ const t = useTranslations(lang);
 
 const pdf = site.files.repertoire && existsSync(join(process.cwd(), 'public', site.files.repertoire)) ? site.files.repertoire : '';
 const text = (v?: { ru: string; en: string }) => (v ? pick(v, lang).trim() : '');
-// 2 или 4 программы — сетка в 2 колонки (без одинокой карточки в ряду), иначе — в 3
-const progCols = [2, 4].includes(programmes.items.length) ? 2 : 3;
 ---
 {programmes.items.length > 0 && (
   <section class="section section--soft" id="programmes">
@@ -27,7 +25,7 @@ const progCols = [2, 4].includes(programmes.items.length) ? 2 : 3;
         <h2>{t('rep.programmes')}</h2>
         {programmes.sample && <p class="rep-sample">{t('rep.sample')}</p>}
       </div>
-      <ul class="programmes" style={`--cols: ${progCols}`}>
+      <ul class="programmes">
         {programmes.items.map((p) => (
           <li class="programme">
             <h3>{pick(p.title, lang)}</h3>
@@ -80,7 +78,10 @@ const progCols = [2, 4].includes(programmes.items.length) ? 2 : 3;
     font-size: 14px; padding: 10px 14px; border: 1px dashed var(--accent); border-radius: 8px; color: var(--accent);
   }
 
-  .programmes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 20px; }
+  /* Две колонки; последняя карточка при нечётном числе — во всю ширину, чтобы не было пустого места */
+  .programmes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .programme:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .programme p { max-width: 72ch; }
   .programme {
     display: flex; flex-direction: column; gap: 12px; padding: 26px;
     border: 1px solid var(--line); border-radius: 10px; background: var(--bg);
