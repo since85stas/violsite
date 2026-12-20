@@ -238,10 +238,16 @@ export function useTranslations(lang: Lang) {
   return (key: UiKey) => ui[lang][key] ?? ui[defaultLang][key];
 }
 
-/** Путь страницы на нужном языке с префиксом сайта: ('/privacy', 'en') → '/en/privacy' (или '/site/en/privacy') */
+/**
+ * Путь страницы на нужном языке с префиксом сайта: ('/privacy', 'en') → '/en/privacy/' (или '/site/en/privacy/').
+ * Всегда со слэшем в конце: страницы лежат как /privacy/index.html, а GitHub Pages перенаправляет
+ * /privacy → /privacy/. Без слэша canonical указывал бы на адрес-редирект и расходился с sitemap —
+ * поисковики тогда не берут страницу в индекс.
+ */
 export function localizePath(path: string, lang: Lang) {
   const clean = path.startsWith('/') ? path : `/${path}`;
-  return withBase(lang === defaultLang ? clean : `/${lang}${clean === '/' ? '/' : clean}`);
+  const slashed = clean.endsWith('/') ? clean : `${clean}/`;
+  return withBase(lang === defaultLang ? slashed : `/${lang}${slashed}`);
 }
 
 /** Выбор значения из двуязычного поля { ru, en } в данных */
