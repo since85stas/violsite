@@ -22,7 +22,7 @@ const text = concerts
       secondary: { href: '#organizers', label: pick(ch.ctaInvite, lang) },
     }
   : {
-      eyebrow: t('hero.eyebrow'), tagline: pick(site.tagline, lang), lead: pick(site.lead, lang), quickMsg: t('hero.quickMsg'),
+      eyebrow: t('hero.eyebrow'), credential: pick(site.credential, lang), tagline: pick(site.tagline, lang), lead: pick(site.lead, lang), quickMsg: t('hero.quickMsg'),
       primary: { href: '#lessons', label: t('hero.ctaLessons') },
       secondary: { href: '#concerts', label: t('hero.ctaConcerts') },
     };
@@ -77,7 +77,10 @@ const nextDate = next
         <span class="eyebrow">{text.eyebrow}</span>{' '}
         <span class="hero__name">{name}</span>
       </h1>
-      <p class="hero__tagline">{text.tagline}</p>
+      <p class="hero__tagline">
+        {'credential' in text && text.credential && <span class="hero__credential">{text.credential}</span>}
+        {text.tagline}
+      </p>
       <p class="hero__lead">{text.lead}</p>
       <div class="hero__actions">
         <a class="btn btn--primary" href={text.primary.href}>{text.primary.label}</a>
@@ -177,6 +180,8 @@ const nextDate = next
     line-height: 1.2;
     text-wrap: balance;
   }
+  /* Регалия — отдельной строкой цветом имени: шрифт Prata есть только в одной начертании, жирный был бы искусственным */
+  .hero__credential { display: block; margin-bottom: 6px; color: #6e340b; }
   .hero__lead { font-size: 18px; color: var(--muted); max-width: 34ch; margin-top: 16px; }
   .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .hero__quick { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; font-size: 15px; color: var(--muted); }
