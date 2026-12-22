@@ -19,6 +19,11 @@
     { "id": "60", "label": { "ru": "Урок 60 минут", "en": "Lesson, 60 min" }, "price": 3000, "currency": "RUB" },
     { "id": "pack8", "label": { "ru": "Абонемент: 8 уроков по 45 минут", "en": "8 lessons × 45 min" }, "price": 18000, "currency": "RUB" }
   ],
+  "_travel_comment": "Выезд к ученику — строка в блоке форматов рядом с ценами (главная и /lessons/). Районы и условие «цена та же» повторены в ответе «Где проходят очные уроки?» ниже: менять вместе.",
+  "travel": {
+    "ru": "С выездом к вам: Люберцы, Котельники, Выхино, район Авиамоторной. Цена та же",
+    "en": "At your home: Lyubertsy, Kotelniki, Vykhino and the Aviamotornaya area. Same price"
+  },
   "form": {
     "whoOptions": [
       { "value": "kid-4-9", "label": { "ru": "Ребёнок 4–9 лет", "en": "Child, 4–9" } },
@@ -155,10 +160,9 @@
             "en": "Where do in-person lessons take place?"
           },
           "a": {
-            "ru": "В {cityAnd}.",
-            "en": "In {cityAnd}."
-          },
-          "_todo": "Дописать подробности: у Елены или с выездом, район или метро в Москве"
+            "ru": "В {cityAnd}. Могу приехать к вам: в Люберцы, Котельники, Выхино или район Авиамоторной. Цена урока с выездом та же.",
+            "en": "In {cityAnd}. I can also come to you in Lyubertsy, Kotelniki, Vykhino or the Aviamotornaya area, at the same price."
+          }
         },
         {
           "q": {

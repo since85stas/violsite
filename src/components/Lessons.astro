@@ -63,6 +63,7 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
         <h3 class="lessons-info__formats">{t('lessons.formats')}</h3>
         <ul class="formats">
           <li><strong>{fillLessons(t('lessons.offline'), lang)}</strong></li>
+          <li><strong>{pick(lessons.travel, lang)}</strong></li>
           <li><strong>{t('lessons.online')}</strong></li>
         </ul>
       </div>
