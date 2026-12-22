@@ -2,8 +2,8 @@
   "_comment": "Общие данные сайта. TODO: заменить заглушки реальными данными от заказчика.",
   "name": { "ru": "Елена Шпагина", "en": "Elena Shpagina" },
   "tagline": {
-    "ru": "Играю на барочной и современной скрипке. Концерты в Москве, уроки очно и онлайн.",
-    "en": "I play Baroque and modern violin. Concerts in Moscow, lessons in person and online."
+    "ru": "Выпускница Московской консерватории. Барочная и современная скрипка, концерты в Москве, уроки очно и онлайн.",
+    "en": "Graduate of the Moscow Conservatory. Baroque and modern violin, concerts in Moscow, lessons in person and online."
   },
   "lead": {
     "ru": "Учу детей с 4 лет и взрослых — с нуля и продолжающих.",
