@@ -59,6 +59,7 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
             <li><span>{pick(p.label, lang)}</span><span class="prices__value">{price(p.price)}</span></li>
           ))}
         </ul>
+        <p class="prices__note">{pick(lessons.pricesNote, lang)}</p>
 
         <h3 class="lessons-info__formats">{t('lessons.formats')}</h3>
         <ul class="formats">
@@ -111,6 +112,7 @@ const price = (p: number) => formatPrice(lang, p, t('lessons.priceOnRequest'));
     border-bottom: 1px solid color-mix(in srgb, var(--warm-ink) 18%, transparent); font-variant-numeric: tabular-nums;
   }
   .prices__value { font-weight: 500; white-space: nowrap; }
+  .prices__note { margin: 12px 0 0; font-size: 15px; color: color-mix(in srgb, var(--warm-ink) 78%, transparent); }
   .lessons-info__formats { margin-top: 36px; }
   .formats li { padding: 8px 0; }
   .formats strong { font-weight: 500; }

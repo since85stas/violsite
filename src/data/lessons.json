@@ -17,8 +17,13 @@
     { "id": "trial", "label": { "ru": "Пробный урок, 30 минут", "en": "Trial lesson, 30 min" }, "price": 1000, "currency": "RUB" },
     { "id": "45", "label": { "ru": "Урок 45 минут", "en": "Lesson, 45 min" }, "price": 2500, "currency": "RUB" },
     { "id": "60", "label": { "ru": "Урок 60 минут", "en": "Lesson, 60 min" }, "price": 3000, "currency": "RUB" },
-    { "id": "pack8", "label": { "ru": "Абонемент: 8 уроков по 45 минут", "en": "8 lessons × 45 min" }, "price": 18000, "currency": "RUB" }
+    { "id": "pack4", "label": { "ru": "Абонемент: 4 урока по 45 минут", "en": "4 lessons × 45 min" }, "price": 9000, "currency": "RUB" }
   ],
+  "_pricesNote_comment": "Примечание под списком цен: главная, /lessons/ и /baroque/.",
+  "pricesNote": {
+    "ru": "Если после пробного урока вы берёте абонемент, стоимость пробного вычитается.",
+    "en": "If you buy the 4-lesson package after your trial, the trial fee is deducted from its price."
+  },
   "_travel_comment": "Выезд к ученику — строка в блоке форматов рядом с ценами (главная и /lessons/). Районы повторены в ответе «Где проходят очные уроки?» ниже: менять вместе.",
   "travel": {
     "ru": "С выездом к вам: Люберцы, Котельники, Выхино, район Авиамоторной",
