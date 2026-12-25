@@ -21,8 +21,8 @@
   ],
   "_pricesNote_comment": "Примечание под списком цен: главная, /lessons/ и /baroque/.",
   "pricesNote": {
-    "ru": "Если после пробного урока вы берёте абонемент, стоимость пробного вычитается.",
-    "en": "If you buy the 4-lesson package after your trial, the trial fee is deducted from its price."
+    "ru": "Абонемент действует месяц. Если вы берёте его после пробного урока, стоимость пробного вычитается.",
+    "en": "The 4-lesson package is valid for one month. If you buy it after your trial, the trial fee is deducted from its price."
   },
   "_travel_comment": "Выезд к ученику — строка в блоке форматов рядом с ценами (главная и /lessons/). Районы повторены в ответе «Где проходят очные уроки?» ниже: менять вместе.",
   "travel": {
@@ -183,7 +183,7 @@
             "en": "Can I reschedule a lesson?"
           },
           "a": null,
-          "_todo": "Правила переноса и отмены, срок абонемента"
+          "_todo": "Правила переноса и отмены (срок абонемента — месяц, см. pricesNote)"
         },
         {
           "q": {
